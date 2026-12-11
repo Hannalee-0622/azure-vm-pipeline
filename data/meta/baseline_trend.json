@@ -1,0 +1,27 @@
+{
+  "days_compared": 7,
+  "median_hour_first_days": {
+    "missing_per_hour": 8923.0,
+    "missing_per_hour_per_1000_vms": 38.97418356355794,
+    "running_vms": 228182.5,
+    "missing_in_gaps_over_1_day": 1332.0,
+    "missing_in_other_gaps": 7230.0,
+    "gaps_started": 759.5
+  },
+  "median_hour_last_days": {
+    "missing_per_hour": 14279.5,
+    "missing_per_hour_per_1000_vms": 62.39271966147959,
+    "running_vms": 228327.5,
+    "missing_in_gaps_over_1_day": 7672.5,
+    "missing_in_other_gaps": 6805.5,
+    "gaps_started": 855.0
+  },
+  "change_pct": {
+    "missing_per_hour": 60.0,
+    "missing_per_hour_per_1000_vms": 60.1,
+    "running_vms": 0.1,
+    "missing_in_gaps_over_1_day": 476.0,
+    "missing_in_other_gaps": -5.9,
+    "gaps_started": 12.6
+  }
+}

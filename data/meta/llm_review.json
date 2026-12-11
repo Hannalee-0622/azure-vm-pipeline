@@ -1,0 +1,103 @@
+{
+ "what": "Every rejected draft and every published report of the 30-day comparison, read one by one against the facts. A judgment by reading, not a calculation.",
+ "reviewed_by": "Claude read all drafts and reports. The 3 unsupported claims were then reviewed by the author.",
+ "first_drafts": {
+  "claude-haiku-5-5": {
+   "rejected": 11,
+   "with_a_wrong_value": 0,
+   "with_a_quantity_word_that_does_not_fit": 0,
+   "days_by_reason": {
+    "number written as a word or key in the wrong place": [
+     0,
+     1,
+     7,
+     18
+    ],
+    "subject left out (\"That rose ...\")": [
+     2,
+     12,
+     20,
+     21,
+     23
+    ],
+    "quantity word without a key (true)": [
+     4
+    ],
+    "number without a key (explains the rank)": [
+     29
+    ]
+   }
+  },
+  "claude-sonnet-5-5": {
+   "rejected": 9,
+   "with_a_wrong_value": 0,
+   "with_a_quantity_word_that_does_not_fit": 0,
+   "days_by_reason": {
+    "number written as a word or key in the wrong place": [
+     1,
+     18,
+     23,
+     24
+    ],
+    "change without saying up or down": [
+     3,
+     6,
+     10,
+     19
+    ],
+    "\"all 100.0%\" (true, key not directly after \"all\") and change without direction": [
+     4
+    ]
+   }
+  }
+ },
+ "basic_reports": {
+  "claude-haiku-5-5 day 12": "second draft was true: \"where 1 is the most\" had no key",
+  "claude-sonnet-5-5 day 4": "second draft was true: \"all 100.0% [returned_share]\""
+ },
+ "published_but_not_supported_by_the_facts": [
+  {
+   "model": "claude-sonnet-5-5",
+   "day": 28,
+   "text": "the most notable problem was collection",
+   "why": "states a cause; the facts only say possible",
+   "confirmed": "reviewed by the author"
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "day": 7,
+   "text": "so nothing points to a collection problem",
+   "why": "a conclusion of its own: readings were missing, just not in unusual numbers",
+   "confirmed": "reviewed by the author"
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "day": 2,
+   "text": "Day 2 was quiet",
+   "why": "a judgment; 186,632 readings were missing",
+   "confirmed": "reviewed by the author"
+  }
+ ],
+ "published_with_awkward_wording": [
+  {
+   "model": "claude-sonnet-5-5",
+   "day": 9,
+   "text": "missing readings fell -10.2%"
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "day": 18,
+   "text": "the only hour ..., which totaled 1 hours"
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "day": 23,
+   "text": "the only one of 1 hour"
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "day": 29,
+   "text": "with the most-affected day at the top"
+  }
+ ]
+}

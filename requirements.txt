@@ -1,0 +1,16 @@
+# Python 3.11.7. Exact versions, so results and tests can be repeated.
+
+# Pipeline
+duckdb==2.0.1
+pandas==2.0.3
+numpy==1.26.4           # not imported here, but pandas 2.0.3 does not work with numpy 2
+
+# Figures
+matplotlib==3.7.2
+
+# Daily reports written by a language model
+anthropic==2.20.0
+python-dotenv==0.21.0   # reads the API key from .env
+
+# Tests
+pytest==7.4.0

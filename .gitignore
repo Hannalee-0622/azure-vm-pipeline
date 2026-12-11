@@ -5,6 +5,7 @@ data/*
 data/meta/*
 !data/meta/*.json
 !data/meta/file_results.csv
+!data/meta/llm_runs.jsonl
 
 # Local notes
 CLAUDE.md
@@ -17,3 +18,4 @@ __pycache__/
 .pytest_cache/
 .DS_Store
 .vscode/
+.env

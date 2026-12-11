@@ -1,0 +1,95 @@
+{
+  "tables": {
+    "fleet_hourly": {
+      "rows": 720,
+      "bytes": 12991,
+      "seconds": 20.37
+    },
+    "fleet_hourly_by_category": {
+      "rows": 2160,
+      "bytes": 33841,
+      "seconds": 49.41
+    },
+    "gaps_hourly": {
+      "rows": 720,
+      "bytes": 8043,
+      "seconds": 0.03
+    },
+    "gaps_by_deployment": {
+      "rows": 33205,
+      "bytes": 1371147,
+      "seconds": 0.19
+    }
+  },
+  "total_bytes": 1426022,
+  "sums": {
+    "fleet_hourly_readings": 1942780023,
+    "fleet_hourly_by_category_readings": 1942780023,
+    "gaps_hourly": {
+      "gaps_started": 879775,
+      "missing_readings": 9359561,
+      "missing_in_gaps_started": 9359561
+    },
+    "gaps_by_deployment": {
+      "deployments": 33205,
+      "with_missing": 14078,
+      "readings": 1942780023,
+      "missing_readings": 9359561
+    },
+    "average_cpu": {
+      "fleet_hourly": 9.652008600084043,
+      "vm_dim": 9.652008600085862,
+      "largest_category_diff": 1.1301182212264393e-10
+    },
+    "expected": {
+      "readings": 1942780023,
+      "gaps": 879775,
+      "missing_readings": 9359561,
+      "deployments": 33205,
+      "deployments_with_missing": 14078
+    }
+  },
+  "checks": {
+    "fleet_hourly_readings_eq_lake": true,
+    "by_category_readings_eq_lake": true,
+    "categories_add_up_to_fleet_in_every_hour": true,
+    "average_cpu_eq_vm_dim": true,
+    "p95_holds_in_every_hour": true,
+    "p95_holds_in_every_hour_and_category": true,
+    "gaps_started_eq_step3": true,
+    "missing_eq_step3": true,
+    "missing_eq_due_minus_present_in_every_hour": true,
+    "deployments_eq_step5": true,
+    "deployment_readings_eq_lake": true,
+    "deployment_missing_eq_step3": true
+  },
+  "all_checks_passed": true,
+  "grain_comparison": {
+    "5_minutes": {
+      "rows": 8639,
+      "most_gaps_started": 6475,
+      "median_gaps_started": 61,
+      "peak_over_median": 106.14754098360656,
+      "peak_at": 7520
+    },
+    "1_hour": {
+      "rows": 720,
+      "most_gaps_started": 28729,
+      "median_gaps_started": 713,
+      "peak_over_median": 40.29312762973352,
+      "peak_at": 626
+    },
+    "1_day": {
+      "rows": 30,
+      "most_gaps_started": 103199,
+      "median_gaps_started": 18231,
+      "peak_over_median": 5.660632987768087,
+      "peak_at": 0
+    }
+  },
+  "seconds": {
+    "gap_list_used_by_gaps_hourly": 53.98,
+    "checks": 24.89,
+    "total": 148.9
+  }
+}

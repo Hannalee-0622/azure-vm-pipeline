@@ -10,6 +10,7 @@ STAGING = LAKE / "_staging"            # files still being written; never query 
 QUARANTINE = ROOT / "data" / "quarantine"  # rows that failed validation, kept for inspection
 META = ROOT / "data" / "meta"          # dimension tables and run results
 
+AGG = ROOT / "data" / "agg"            # small summary tables for dashboards
 LOCK = ROOT / "data" / "ingest.lock"   # held while an ingest is running
 
 BASE_URL = "https://github.com/Azure/AzurePublicDataset/releases/download/dataset-v2"

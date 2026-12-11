@@ -75,7 +75,7 @@ def report(result: dict) -> None:
     print(f"\n{result['file']}: {result['rows']:,} rows, {result['seconds']}s")
     for c, r in result["columns"].items():
         print(f"  {c}: max error {r['max_error']}, mean error {r['mean_error']}")
-    print("통과" if result["passed"] else "실패", f"(기준: 최대 오차 < {result['threshold']})")
+    print("PASSED" if result["passed"] else "FAILED", f"(limit: max error < {result['threshold']})")
 
 
 def test_float_precision():

@@ -12,6 +12,12 @@ be, and what can be learned from the readings that are missing.
 - Of the 349,825 VMs with enough data to judge, 45.0% have a p95 CPU below 20%. Moving them one
   size down would free an estimated 9.5% of core-hours, or only 1.5% if each VM's highest peak
   must still fit.
+- Four summary tables (1.4 MB, 12 checks passed) let the figures work without reading the 27.5 GB lake again.
+- The figures show when readings went missing: the worst hour was day 0, 21:00, with 90,758. In 66 of 720 hours an unusually
+  large share of VMs stopped reporting, which may point to a collection failure.
+- A language model wrote a report for each of the 30 days from facts calculated beforehand. The published reports contain
+  no wrong value. The checker stopped texts that broke its format rules, but missed 3 unsupported claims, which were
+  reviewed by the author.
 
 ## Why this project
 
@@ -19,7 +25,7 @@ The work is mostly about trust: loading a data set that does not fit in memory, 
 be stopped and restarted, without losing or repeating rows, and being able to prove it. The
 analysis then shows what the checked data can and cannot support.
 
-It uses Python, DuckDB and Parquet only. One laptop is enough for this size, so a cluster would
+Processing uses Python, DuckDB and Parquet only; matplotlib draws the figures and the Claude API writes the daily reports. One laptop is enough for this size, so a cluster would
 add work without adding anything to the result.
 
 ## Data source
@@ -51,6 +57,12 @@ flowchart LR
   D --> A
   G --> A
   A --> J[rightsizing.json]
+  L --> S[build_aggregates.py] --> T[(summary tables)]
+  T --> M[make_figures.py] --> P[figures]
+  J --> M
+  T --> O[ops_facts.py] --> K[facts per day]
+  L -->|deployments per day| O
+  K --> W[ops_report.py: model writes, code checks] --> X[daily reports]
 ```
 
 Each raw file is downloaded, checked, written to a staging folder, moved into the lake, logged,
@@ -66,11 +78,24 @@ pipeline/
   rightsizing.py        CPU use per VM and the effect of smaller sizes
   gap_patterns.py       patterns in missing readings (called by rightsizing.py)
   compare_storage.py    Parquet size of raw file 1 with FLOAT and with DOUBLE
-tests/                  small hand-made data with known answers
+  build_aggregates.py   lake -> four summary tables, compared with earlier results
+  check_day0_gaps.py    is day 0 really the worst day for missing readings?
+  check_baseline_trend.py  does the normal level of missing readings rise?
+  make_figures.py       summary tables -> docs/figures; stops if a title no longer fits the data
+  ops_facts.py          the facts for each day's report
+  llm.py                the only file that knows a model service; one line selects the model
+  ops_verify.py         checks a report against the facts
+  ops_report.py         writes, checks and logs the daily reports; compares models
+tests/                  small hand-made data with known answers; no API calls
+docs/
+  report.md             the operations report, with what each figure can and cannot show
+  figures/              6 figures
+  ops_reports/          30 daily reports per model
 data/
   lake/readings/        day=D/hour=H/f<file_no>_<n>.parquet   (not in git)
   quarantine/           rejected rows with the reason          (not in git)
-  meta/                 results; only the small .json and .csv files are in git
+  agg/                  summary tables                         (not in git)
+  meta/                 results; only the small .json, .jsonl and .csv files are in git
 ```
 
 ## Checks and results
@@ -166,6 +191,84 @@ deployment, first or last hour, low CPU.
 
 These are patterns, not causes.
 
+## Summary tables
+
+Figures and reports need the same totals again and again. Four small tables hold them, so the figures never read the lake. The daily
+facts read it for one thing: the deployments that stood out on each day.
+
+| Table | One row per | Rows |
+|---|---|---|
+| `fleet_hourly` | hour: readings, running VMs, average and p95 CPU | 720 |
+| `fleet_hourly_by_category` | hour and VM category: the same | 2,160 |
+| `gaps_hourly` | hour: VMs that stopped reporting, missing readings | 720 |
+| `gaps_by_deployment` | deployment: readings and missing readings | 33,205 |
+
+**Why hours?** An incident must stand out, and the table must stay small. This compares the busiest interval with a normal one,
+by the number of gaps that began:
+
+| Interval | Rows for 30 days | Busiest / median |
+|---|---|---|
+| 5 minutes | 8,639 | 106x |
+| **1 hour** | **720** | **40x** |
+| 1 day | 30 | 5.7x |
+
+Days hide most of an incident. Five minutes show it best but need 12 times as many rows; when the exact minute matters, the lake
+still has it. Running VMs and p95 must not be added up or averaged over hours: a VM is counted in every hour it runs, and
+the average of several p95 values is not a p95.
+
+Building the tables took 149 s including 12 checks against the lake and earlier results. All passed (`agg_summary.json`).
+
+## Figures
+
+All six figures, with what each can and cannot show, are in the [operations report](docs/report.md). Their titles are
+calculated from the data, and the script stops if a title is no longer true.
+
+![Two panels over 30 days: missing readings per hour, highest on day 0 at 21:00, and the share of VMs with a new gap with 66 unusual hours marked.](docs/figures/missing_by_hour.png)
+
+Most readings went missing on day 0, but that is not when the largest share of VMs stopped: day 26, 02:00, with 11.35%. The normal
+level also rises by 60% from the first to the last 7 days. That does not prove worse collection: long gaps cannot be seen at the
+start of the recording, so their number grows even if nothing changes.
+
+![Spread of p95 CPU by VM size. The median is below 32% up to 24 cores and 89% above.](docs/figures/p95_by_core.png)
+
+![Core-hours freed at three p95 limits: 4.8%, 9.5% and 12.7%, and only 1.0%, 1.5% and 1.8% if the highest peak must fit.](docs/figures/core_hours_freed.png)
+
+## Daily reports written by a language model
+
+**How it works**
+
+1. **Facts first.** Code calculates 23 to 25 facts per day. The model sees only these, never the data, so it has nothing to calculate.
+2. **The model writes.** It must put the name of the fact after every number: `90,758 [worst_hour_missing]`.
+3. **Code checks.** Every number and every word such as "all" or "most" is compared with the fact it names. Causes may only be
+   called possible. A rejected text is rewritten once; after that, a fixed text filled in by code is published instead.
+
+Example: [day 26](docs/ops_reports/claude-haiku-5-5/day_26.md).
+
+| 30 days, one report each | claude-haiku-5-5 | claude-sonnet-5-5 |
+|---|---|---|
+| First drafts accepted | 19 | 21 |
+| Rewrites | 11 | 9 |
+| Replaced by the fixed text | 1 | 1 |
+| Wrong values in published reports | 0 | 0 |
+| Wrong values in rejected first drafts | 0 | 0 |
+| Unsupported claims the checker missed | 0 | 3 |
+| Cost (USD) | 0.0318 | 0.3187 |
+| Seconds per report | 6.4 | 4.1 |
+
+**What this does and does not show**
+- The published reports contain no wrong value.
+- The checker did not stop any wrong value, because the models wrote none. It stopped texts that broke the format rules, such as
+  "nine hours" instead of "9". That it would catch a wrong value is shown only by tests with texts made wrong on purpose.
+- The checker let through 3 unsupported claims (found by an AI assistant reading all reports, reviewed by the author), for example "the most notable problem was
+  collection" on day 28, where the facts only allow "possible".
+
+**What the checker cannot catch:** judgments without a number, causes worded in a way that is not on its list, a right number
+described wrongly (the lowest called the highest), facts that were left out, and mistakes in the facts themselves.
+So the reports are drafts for a person to read. Details are in [section 7 of the report](docs/report.md#7-daily-reports-written-by-a-language-model).
+
+The default is `claude-haiku-5-5`: a tenth of the cost, and no unsupported claim in this run. With 30 reports per model, that is
+a first impression, not proof that it is the better model.
+
 ## Design decisions
 
 | Decision | Why | Alternative |
@@ -180,6 +283,9 @@ These are patterns, not causes.
 | A lock held by the operating system | It is released even if the process is killed | A marker file: would stay behind and block the next run |
 | Check repeated rows one day at a time | Less memory, and equal times always fall on the same day | One query over all rows: simpler, more memory |
 | Exact p95 that picks a real reading | It matches the published values for every VM | Approximate or interpolated p95: would not match |
+| Summary tables per hour | Incidents stay visible in 720 rows | Per day: hides them. Per 5 minutes: 12 times the rows |
+| The model names the fact behind every number | Each number has exactly one right value | Search all facts for it: a wrong number can match another fact by chance |
+| Code checks the reports, not a second model | The same text always gets the same verdict, with a reason | A model as judge: understands wording better, but can be wrong itself |
 | Leave out VMs with 5% or more missing | p95 ignores the top 5%, so if that much is missing it could hide any value | Fill the holes with guesses |
 
 ## Limits
@@ -200,18 +306,25 @@ These are patterns, not causes.
 - While a file is being moved into the lake, a query can briefly see only some of its rows.
 - The pattern shares depend on the order in which patterns are checked. `rightsizing.json` also
   has the shares without an order.
-- The stopped-load experiment was run once on five files, and its script is not included. Every other result file except
-  `test_results.json` (a record of one test run) can be rebuilt with the scripts here.
+- The stopped-load experiment was run once on five files, and its script is not included. Most other result files can be rebuilt with the scripts here.
+  The exceptions are `test_results.json` (a record of one test run), `llm_review.json` (a judgment from reading the reports) and
+  `llm_runs.jsonl` (a log: a model writes a different text each time, so new runs will give other counts).
 - Rebuilt sizes in `storage_compare.json` differ slightly each time, because several threads write
   rows in a varying order. The stored values are the same, and so is the 45.8% when re-measured.
 
 ## How to run
 
-Last run with Python 3.11.7, DuckDB 2.0.1, pandas 2.0.3 and pytest 7.4.0.
+Last run with Python 3.11.7. `requirements.txt` has the exact package versions.
 
 ```
-pip install duckdb==2.0.1 pandas pytest
+pip install -r requirements.txt
 ```
+
+**API key, only for the daily reports.** Create a file named `.env` in the project folder with this line:
+```
+ANTHROPIC_API_KEY=your-key-here
+```
+Git ignores this file. The key is read only when a report is written, and it is never logged.
 
 **Tests only (a few seconds, no download):**
 ```
@@ -227,11 +340,27 @@ python summarize_ingest.py
 python cross_file_checks.py
 python rightsizing.py
 python compare_storage.py                    # optional; needs raw file 1 and downloads it again
+python build_aggregates.py
+python check_day0_gaps.py
+python check_baseline_trend.py
+python make_figures.py
+python ops_facts.py
 ```
 The scripts must run in this order, and they replace the result files in `data/meta`.
+
+**Daily reports.** These need the API key and cost money. They need only `ops_facts.json`, which is in git, not the lake.
+```
+python ops_report.py --days all --estimate                   # shows the cost, calls nothing
+python ops_report.py --days 0 26                             # two days with the default model
+python ops_report.py --days all --model claude-sonnet-5-5
+python ops_report.py --compare                               # compares the models from the log
+```
+A day that is already done is skipped, and no call is made if the total in `llm_runs.jsonl` could pass 1 US dollar. The log in this
+repository already has all 30 days and counts $0.61 (part of it estimated). To make your own reports, move that file away first.
+
 `tests/test_precision.py` checks the `FLOAT` error on raw file 1 and downloads that file if needed.
 
-All 19 tests pass. Every figure above comes from the `.json` files in [data/meta](data/meta);
+All 88 tests pass. In a fresh copy one of them is skipped until `data/agg` has been built. Every number above comes from the result files in [data/meta](data/meta);
 percentages and rounded values are calculated from them.
 
 ## Credit

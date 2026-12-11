@@ -1,0 +1,66 @@
+{
+  "top_days_all_gaps": [
+    {
+      "day": 0,
+      "gaps": 103199
+    },
+    {
+      "day": 20,
+      "gaps": 72475
+    },
+    {
+      "day": 28,
+      "gaps": 66699
+    },
+    {
+      "day": 29,
+      "gaps": 59338
+    },
+    {
+      "day": 21,
+      "gaps": 56901
+    }
+  ],
+  "top_days_equal_chance": [
+    {
+      "day": 0,
+      "gaps": 103030
+    },
+    {
+      "day": 20,
+      "gaps": 72135
+    },
+    {
+      "day": 28,
+      "gaps": 66696
+    },
+    {
+      "day": 21,
+      "gaps": 56711
+    },
+    {
+      "day": 26,
+      "gaps": 47658
+    }
+  ],
+  "gaps_per_hour": {
+    "median_all_hours": 713.5,
+    "day0_before_window": 1115.8,
+    "day0_window": 9606.888888888889
+  },
+  "window_hours": [
+    15,
+    23
+  ],
+  "window": {
+    "gaps": 86462,
+    "vms": 82526,
+    "subscriptions": 3356,
+    "deployments": 3388,
+    "share_back_within_65_minutes": 0.9949804538409938,
+    "vms_seen_in_window": 263334,
+    "share_of_vms_hit": 0.3133890800276455
+  },
+  "vms_with_one_gap_in_window": 81105,
+  "seconds": 54.6
+}

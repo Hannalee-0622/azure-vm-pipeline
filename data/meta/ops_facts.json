@@ -1,0 +1,3717 @@
+{
+ "deployment_ids": {
+  "sFm30SKw": "I2INTLpokoBCCxB/xrDP8sapLkt1SzTFI7hL/lBuYLMLVesMBJPhf2y2EbzmFuCrmPPxjGmTNxLXC5sFm30SKw==",
+  "jQKpHY3A": "I2INTLpokoBCCxB/xrDP8sapLkt1SzTFI7hL/lBuYLPsJ7pobVBoI2ijgo+SJORk/MCyX9b7JQ8xZYjQKpHY3A==",
+  "8NleXF/w": "K8lAQjGTDJ2gvxuTHVAgUCBO2avCPOjvACbJDpl+XGEeuXgAJUoPPUV6inyMAD0gPlgt+4Z0HqwEXF8NleXF/w==",
+  "k+kQMvWQ": "fIRf+CYG8jmlnysPUgzCuo7L/D1tV9jirr4FaJCQtaI7/nusiVYr9XIWgq6AIV3C0RDcl+iWmWhT3Fk+kQMvWQ==",
+  "nhMrnCLA": "m/co03Y1vwthU+9+onwyM4ObkPdfIu5ETLyKma2/x7BqpEb7uR1N7z/qnP1hthIVgK4PjQhYYHIkgFnhMrnCLA==",
+  "tnTvubjA": "m/co03Y1vwthU+9+onwyM4ObkPdfIu5ETLyKma2/x7BqpEb7uR1N7z/qnP1hthIVlUKFzZf9tgUS30tnTvubjA==",
+  "Ppgp8VVw": "m/co03Y1vwthU+9+onwyM4ObkPdfIu5ETLyKma2/x7CX3fAeYn+XWUN4IWm6kLSr2IzgmLavkdWRkGPpgp8VVw==",
+  "bOHLFSjA": "m/co03Y1vwthU+9+onwyM4ObkPdfIu5ETLyKma2/x7CX3fAeYn+XWUN4IWm6kLSrc7fjaUmVe6ABpfbOHLFSjA==",
+  "ePlGO2lQ": "oheBKnOZgrUMN5KLf8Rhk2sJUkIL/1LBfM5oRAlhb2oWz3/jxTGhQq4mcvFpUTNl1GwrmPUtvIQ+f0ePlGO2lQ==",
+  "vUY6x4Gw": "r9c+2OUC0DcIjOf9nmyCynf+/FpnzTfLdcIu/3lpMluBBVbdXZAouSBEryMAD2++EOGBW/auQfXMy4vUY6x4Gw==",
+  "PoB8gEmQ": "tGInpwc5Wi0Tq15xunBKLtsbC6Bxk5LP2e+NIsoDe/D3jg/HUmFKSYfcy6Re2AnRKmmJLY0FHwg+tQPoB8gEmQ=="
+ },
+ "days": {
+  "0": {
+   "missing_total": {
+    "value": 670951,
+    "unit": "readings",
+    "meaning": "missing readings during the day"
+   },
+   "missing_share": {
+    "value": 1.03,
+    "unit": "%",
+    "meaning": "missing readings as a share of the expected readings"
+   },
+   "missing_rank": {
+    "value": "1 of 30",
+    "unit": "text",
+    "meaning": "rank of the day by missing readings; 1 is the day with the most"
+   },
+   "worst_hour": {
+    "value": "21:00",
+    "unit": "text",
+    "meaning": "hour with the most missing readings"
+   },
+   "worst_hour_missing": {
+    "value": 90758,
+    "unit": "readings",
+    "meaning": "missing readings in that hour"
+   },
+   "failure_hours": {
+    "value": 9,
+    "unit": "hours",
+    "meaning": "hours with a possible collection failure: an unusually large share of VMs stopped reporting"
+   },
+   "failure_hours_when": {
+    "value": "15:00-23:59",
+    "unit": "text",
+    "meaning": "when those hours were"
+   },
+   "stopped_hour": {
+    "value": "16:00",
+    "unit": "text",
+    "meaning": "hour in which the largest share of VMs stopped reporting"
+   },
+   "stopped_vms": {
+    "value": 14912,
+    "unit": "VMs",
+    "meaning": "VMs that stopped reporting in that hour"
+   },
+   "stopped_share": {
+    "value": 6.48,
+    "unit": "%",
+    "meaning": "the same as a share of running VMs"
+   },
+   "returned_share": {
+    "value": 100.0,
+    "unit": "%",
+    "meaning": "share of those stopped VMs that came back later"
+   },
+   "running_vms_min": {
+    "value": 227056,
+    "unit": "VMs",
+    "meaning": "fewest running VMs in any hour"
+   },
+   "running_vms_max": {
+    "value": 232071,
+    "unit": "VMs",
+    "meaning": "most running VMs in any hour"
+   },
+   "avg_cpu": {
+    "value": 9.71,
+    "unit": "%",
+    "meaning": "average CPU use of the running VMs"
+   },
+   "deployment_1_id": {
+    "value": "PoB8gEmQ",
+    "unit": "text",
+    "meaning": "deployment with the number 1 most missing readings on this day (shortened id)"
+   },
+   "deployment_1_missing": {
+    "value": 26153,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_1_share": {
+    "value": 3.9,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_2_id": {
+    "value": "k+kQMvWQ",
+    "unit": "text",
+    "meaning": "deployment with the number 2 most missing readings on this day (shortened id)"
+   },
+   "deployment_2_missing": {
+    "value": 21536,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_2_share": {
+    "value": 3.2,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_3_id": {
+    "value": "8NleXF/w",
+    "unit": "text",
+    "meaning": "deployment with the number 3 most missing readings on this day (shortened id)"
+   },
+   "deployment_3_missing": {
+    "value": 18946,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_3_share": {
+    "value": 2.8,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   }
+  },
+  "1": {
+   "missing_total": {
+    "value": 251422,
+    "unit": "readings",
+    "meaning": "missing readings during the day"
+   },
+   "missing_share": {
+    "value": 0.39,
+    "unit": "%",
+    "meaning": "missing readings as a share of the expected readings"
+   },
+   "missing_rank": {
+    "value": "22 of 30",
+    "unit": "text",
+    "meaning": "rank of the day by missing readings; 1 is the day with the most"
+   },
+   "missing_change": {
+    "value": -62.5,
+    "unit": "change %",
+    "meaning": "change in missing readings from the previous day"
+   },
+   "worst_hour": {
+    "value": "10:00",
+    "unit": "text",
+    "meaning": "hour with the most missing readings"
+   },
+   "worst_hour_missing": {
+    "value": 26112,
+    "unit": "readings",
+    "meaning": "missing readings in that hour"
+   },
+   "failure_hours": {
+    "value": 2,
+    "unit": "hours",
+    "meaning": "hours with a possible collection failure: an unusually large share of VMs stopped reporting"
+   },
+   "failure_hours_when": {
+    "value": "02:00-02:59, 09:00-09:59",
+    "unit": "text",
+    "meaning": "when those hours were"
+   },
+   "stopped_hour": {
+    "value": "09:00",
+    "unit": "text",
+    "meaning": "hour in which the largest share of VMs stopped reporting"
+   },
+   "stopped_vms": {
+    "value": 4863,
+    "unit": "VMs",
+    "meaning": "VMs that stopped reporting in that hour"
+   },
+   "stopped_share": {
+    "value": 2.15,
+    "unit": "%",
+    "meaning": "the same as a share of running VMs"
+   },
+   "returned_share": {
+    "value": 100.0,
+    "unit": "%",
+    "meaning": "share of those stopped VMs that came back later"
+   },
+   "running_vms_min": {
+    "value": 225617,
+    "unit": "VMs",
+    "meaning": "fewest running VMs in any hour"
+   },
+   "running_vms_max": {
+    "value": 231707,
+    "unit": "VMs",
+    "meaning": "most running VMs in any hour"
+   },
+   "avg_cpu": {
+    "value": 9.12,
+    "unit": "%",
+    "meaning": "average CPU use of the running VMs"
+   },
+   "avg_cpu_change": {
+    "value": -0.59,
+    "unit": "change pp",
+    "meaning": "change in average CPU from the previous day, in percentage points"
+   },
+   "deployment_1_id": {
+    "value": "PoB8gEmQ",
+    "unit": "text",
+    "meaning": "deployment with the number 1 most missing readings on this day (shortened id)"
+   },
+   "deployment_1_missing": {
+    "value": 33314,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_1_share": {
+    "value": 13.3,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_2_id": {
+    "value": "k+kQMvWQ",
+    "unit": "text",
+    "meaning": "deployment with the number 2 most missing readings on this day (shortened id)"
+   },
+   "deployment_2_missing": {
+    "value": 20186,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_2_share": {
+    "value": 8.0,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_3_id": {
+    "value": "8NleXF/w",
+    "unit": "text",
+    "meaning": "deployment with the number 3 most missing readings on this day (shortened id)"
+   },
+   "deployment_3_missing": {
+    "value": 18208,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_3_share": {
+    "value": 7.2,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   }
+  },
+  "2": {
+   "missing_total": {
+    "value": 186632,
+    "unit": "readings",
+    "meaning": "missing readings during the day"
+   },
+   "missing_share": {
+    "value": 0.29,
+    "unit": "%",
+    "meaning": "missing readings as a share of the expected readings"
+   },
+   "missing_rank": {
+    "value": "29 of 30",
+    "unit": "text",
+    "meaning": "rank of the day by missing readings; 1 is the day with the most"
+   },
+   "missing_change": {
+    "value": -25.8,
+    "unit": "change %",
+    "meaning": "change in missing readings from the previous day"
+   },
+   "worst_hour": {
+    "value": "01:00",
+    "unit": "text",
+    "meaning": "hour with the most missing readings"
+   },
+   "worst_hour_missing": {
+    "value": 8920,
+    "unit": "readings",
+    "meaning": "missing readings in that hour"
+   },
+   "failure_hours": {
+    "value": 0,
+    "unit": "hours",
+    "meaning": "hours with a possible collection failure: an unusually large share of VMs stopped reporting"
+   },
+   "stopped_hour": {
+    "value": "05:00",
+    "unit": "text",
+    "meaning": "hour in which the largest share of VMs stopped reporting"
+   },
+   "stopped_vms": {
+    "value": 814,
+    "unit": "VMs",
+    "meaning": "VMs that stopped reporting in that hour"
+   },
+   "stopped_share": {
+    "value": 0.36,
+    "unit": "%",
+    "meaning": "the same as a share of running VMs"
+   },
+   "returned_share": {
+    "value": 100.0,
+    "unit": "%",
+    "meaning": "share of those stopped VMs that came back later"
+   },
+   "running_vms_min": {
+    "value": 224799,
+    "unit": "VMs",
+    "meaning": "fewest running VMs in any hour"
+   },
+   "running_vms_max": {
+    "value": 228303,
+    "unit": "VMs",
+    "meaning": "most running VMs in any hour"
+   },
+   "avg_cpu": {
+    "value": 9.1,
+    "unit": "%",
+    "meaning": "average CPU use of the running VMs"
+   },
+   "avg_cpu_change": {
+    "value": -0.02,
+    "unit": "change pp",
+    "meaning": "change in average CPU from the previous day, in percentage points"
+   },
+   "deployment_1_id": {
+    "value": "PoB8gEmQ",
+    "unit": "text",
+    "meaning": "deployment with the number 1 most missing readings on this day (shortened id)"
+   },
+   "deployment_1_missing": {
+    "value": 38507,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_1_share": {
+    "value": 20.6,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_2_id": {
+    "value": "k+kQMvWQ",
+    "unit": "text",
+    "meaning": "deployment with the number 2 most missing readings on this day (shortened id)"
+   },
+   "deployment_2_missing": {
+    "value": 22286,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_2_share": {
+    "value": 11.9,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_3_id": {
+    "value": "8NleXF/w",
+    "unit": "text",
+    "meaning": "deployment with the number 3 most missing readings on this day (shortened id)"
+   },
+   "deployment_3_missing": {
+    "value": 20659,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_3_share": {
+    "value": 11.1,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   }
+  },
+  "3": {
+   "missing_total": {
+    "value": 198593,
+    "unit": "readings",
+    "meaning": "missing readings during the day"
+   },
+   "missing_share": {
+    "value": 0.31,
+    "unit": "%",
+    "meaning": "missing readings as a share of the expected readings"
+   },
+   "missing_rank": {
+    "value": "28 of 30",
+    "unit": "text",
+    "meaning": "rank of the day by missing readings; 1 is the day with the most"
+   },
+   "missing_change": {
+    "value": 6.4,
+    "unit": "change %",
+    "meaning": "change in missing readings from the previous day"
+   },
+   "worst_hour": {
+    "value": "17:00",
+    "unit": "text",
+    "meaning": "hour with the most missing readings"
+   },
+   "worst_hour_missing": {
+    "value": 9650,
+    "unit": "readings",
+    "meaning": "missing readings in that hour"
+   },
+   "failure_hours": {
+    "value": 0,
+    "unit": "hours",
+    "meaning": "hours with a possible collection failure: an unusually large share of VMs stopped reporting"
+   },
+   "stopped_hour": {
+    "value": "16:00",
+    "unit": "text",
+    "meaning": "hour in which the largest share of VMs stopped reporting"
+   },
+   "stopped_vms": {
+    "value": 1057,
+    "unit": "VMs",
+    "meaning": "VMs that stopped reporting in that hour"
+   },
+   "stopped_share": {
+    "value": 0.46,
+    "unit": "%",
+    "meaning": "the same as a share of running VMs"
+   },
+   "returned_share": {
+    "value": 100.0,
+    "unit": "%",
+    "meaning": "share of those stopped VMs that came back later"
+   },
+   "running_vms_min": {
+    "value": 225294,
+    "unit": "VMs",
+    "meaning": "fewest running VMs in any hour"
+   },
+   "running_vms_max": {
+    "value": 231656,
+    "unit": "VMs",
+    "meaning": "most running VMs in any hour"
+   },
+   "avg_cpu": {
+    "value": 9.7,
+    "unit": "%",
+    "meaning": "average CPU use of the running VMs"
+   },
+   "avg_cpu_change": {
+    "value": 0.6,
+    "unit": "change pp",
+    "meaning": "change in average CPU from the previous day, in percentage points"
+   },
+   "deployment_1_id": {
+    "value": "PoB8gEmQ",
+    "unit": "text",
+    "meaning": "deployment with the number 1 most missing readings on this day (shortened id)"
+   },
+   "deployment_1_missing": {
+    "value": 38458,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_1_share": {
+    "value": 19.4,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_2_id": {
+    "value": "k+kQMvWQ",
+    "unit": "text",
+    "meaning": "deployment with the number 2 most missing readings on this day (shortened id)"
+   },
+   "deployment_2_missing": {
+    "value": 23600,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_2_share": {
+    "value": 11.9,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_3_id": {
+    "value": "8NleXF/w",
+    "unit": "text",
+    "meaning": "deployment with the number 3 most missing readings on this day (shortened id)"
+   },
+   "deployment_3_missing": {
+    "value": 21634,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_3_share": {
+    "value": 10.9,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   }
+  },
+  "4": {
+   "missing_total": {
+    "value": 232456,
+    "unit": "readings",
+    "meaning": "missing readings during the day"
+   },
+   "missing_share": {
+    "value": 0.36,
+    "unit": "%",
+    "meaning": "missing readings as a share of the expected readings"
+   },
+   "missing_rank": {
+    "value": "26 of 30",
+    "unit": "text",
+    "meaning": "rank of the day by missing readings; 1 is the day with the most"
+   },
+   "missing_change": {
+    "value": 17.1,
+    "unit": "change %",
+    "meaning": "change in missing readings from the previous day"
+   },
+   "worst_hour": {
+    "value": "01:00",
+    "unit": "text",
+    "meaning": "hour with the most missing readings"
+   },
+   "worst_hour_missing": {
+    "value": 14119,
+    "unit": "readings",
+    "meaning": "missing readings in that hour"
+   },
+   "failure_hours": {
+    "value": 0,
+    "unit": "hours",
+    "meaning": "hours with a possible collection failure: an unusually large share of VMs stopped reporting"
+   },
+   "stopped_hour": {
+    "value": "00:00",
+    "unit": "text",
+    "meaning": "hour in which the largest share of VMs stopped reporting"
+   },
+   "stopped_vms": {
+    "value": 1366,
+    "unit": "VMs",
+    "meaning": "VMs that stopped reporting in that hour"
+   },
+   "stopped_share": {
+    "value": 0.59,
+    "unit": "%",
+    "meaning": "the same as a share of running VMs"
+   },
+   "returned_share": {
+    "value": 100.0,
+    "unit": "%",
+    "meaning": "share of those stopped VMs that came back later"
+   },
+   "running_vms_min": {
+    "value": 225882,
+    "unit": "VMs",
+    "meaning": "fewest running VMs in any hour"
+   },
+   "running_vms_max": {
+    "value": 232113,
+    "unit": "VMs",
+    "meaning": "most running VMs in any hour"
+   },
+   "avg_cpu": {
+    "value": 9.76,
+    "unit": "%",
+    "meaning": "average CPU use of the running VMs"
+   },
+   "avg_cpu_change": {
+    "value": 0.06,
+    "unit": "change pp",
+    "meaning": "change in average CPU from the previous day, in percentage points"
+   },
+   "deployment_1_id": {
+    "value": "PoB8gEmQ",
+    "unit": "text",
+    "meaning": "deployment with the number 1 most missing readings on this day (shortened id)"
+   },
+   "deployment_1_missing": {
+    "value": 37472,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_1_share": {
+    "value": 16.1,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_2_id": {
+    "value": "k+kQMvWQ",
+    "unit": "text",
+    "meaning": "deployment with the number 2 most missing readings on this day (shortened id)"
+   },
+   "deployment_2_missing": {
+    "value": 23573,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_2_share": {
+    "value": 10.1,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_3_id": {
+    "value": "8NleXF/w",
+    "unit": "text",
+    "meaning": "deployment with the number 3 most missing readings on this day (shortened id)"
+   },
+   "deployment_3_missing": {
+    "value": 22799,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_3_share": {
+    "value": 9.8,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   }
+  },
+  "5": {
+   "missing_total": {
+    "value": 223147,
+    "unit": "readings",
+    "meaning": "missing readings during the day"
+   },
+   "missing_share": {
+    "value": 0.34,
+    "unit": "%",
+    "meaning": "missing readings as a share of the expected readings"
+   },
+   "missing_rank": {
+    "value": "27 of 30",
+    "unit": "text",
+    "meaning": "rank of the day by missing readings; 1 is the day with the most"
+   },
+   "missing_change": {
+    "value": -4.0,
+    "unit": "change %",
+    "meaning": "change in missing readings from the previous day"
+   },
+   "worst_hour": {
+    "value": "17:00",
+    "unit": "text",
+    "meaning": "hour with the most missing readings"
+   },
+   "worst_hour_missing": {
+    "value": 10151,
+    "unit": "readings",
+    "meaning": "missing readings in that hour"
+   },
+   "failure_hours": {
+    "value": 0,
+    "unit": "hours",
+    "meaning": "hours with a possible collection failure: an unusually large share of VMs stopped reporting"
+   },
+   "stopped_hour": {
+    "value": "16:00",
+    "unit": "text",
+    "meaning": "hour in which the largest share of VMs stopped reporting"
+   },
+   "stopped_vms": {
+    "value": 906,
+    "unit": "VMs",
+    "meaning": "VMs that stopped reporting in that hour"
+   },
+   "stopped_share": {
+    "value": 0.4,
+    "unit": "%",
+    "meaning": "the same as a share of running VMs"
+   },
+   "returned_share": {
+    "value": 100.0,
+    "unit": "%",
+    "meaning": "share of those stopped VMs that came back later"
+   },
+   "running_vms_min": {
+    "value": 227339,
+    "unit": "VMs",
+    "meaning": "fewest running VMs in any hour"
+   },
+   "running_vms_max": {
+    "value": 232539,
+    "unit": "VMs",
+    "meaning": "most running VMs in any hour"
+   },
+   "avg_cpu": {
+    "value": 9.61,
+    "unit": "%",
+    "meaning": "average CPU use of the running VMs"
+   },
+   "avg_cpu_change": {
+    "value": -0.15,
+    "unit": "change pp",
+    "meaning": "change in average CPU from the previous day, in percentage points"
+   },
+   "deployment_1_id": {
+    "value": "PoB8gEmQ",
+    "unit": "text",
+    "meaning": "deployment with the number 1 most missing readings on this day (shortened id)"
+   },
+   "deployment_1_missing": {
+    "value": 35242,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_1_share": {
+    "value": 15.8,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_2_id": {
+    "value": "k+kQMvWQ",
+    "unit": "text",
+    "meaning": "deployment with the number 2 most missing readings on this day (shortened id)"
+   },
+   "deployment_2_missing": {
+    "value": 21154,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_2_share": {
+    "value": 9.5,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_3_id": {
+    "value": "8NleXF/w",
+    "unit": "text",
+    "meaning": "deployment with the number 3 most missing readings on this day (shortened id)"
+   },
+   "deployment_3_missing": {
+    "value": 21143,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_3_share": {
+    "value": 9.5,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   }
+  },
+  "6": {
+   "missing_total": {
+    "value": 239689,
+    "unit": "readings",
+    "meaning": "missing readings during the day"
+   },
+   "missing_share": {
+    "value": 0.37,
+    "unit": "%",
+    "meaning": "missing readings as a share of the expected readings"
+   },
+   "missing_rank": {
+    "value": "24 of 30",
+    "unit": "text",
+    "meaning": "rank of the day by missing readings; 1 is the day with the most"
+   },
+   "missing_change": {
+    "value": 7.4,
+    "unit": "change %",
+    "meaning": "change in missing readings from the previous day"
+   },
+   "worst_hour": {
+    "value": "16:00",
+    "unit": "text",
+    "meaning": "hour with the most missing readings"
+   },
+   "worst_hour_missing": {
+    "value": 11322,
+    "unit": "readings",
+    "meaning": "missing readings in that hour"
+   },
+   "failure_hours": {
+    "value": 0,
+    "unit": "hours",
+    "meaning": "hours with a possible collection failure: an unusually large share of VMs stopped reporting"
+   },
+   "stopped_hour": {
+    "value": "19:00",
+    "unit": "text",
+    "meaning": "hour in which the largest share of VMs stopped reporting"
+   },
+   "stopped_vms": {
+    "value": 999,
+    "unit": "VMs",
+    "meaning": "VMs that stopped reporting in that hour"
+   },
+   "stopped_share": {
+    "value": 0.43,
+    "unit": "%",
+    "meaning": "the same as a share of running VMs"
+   },
+   "returned_share": {
+    "value": 100.0,
+    "unit": "%",
+    "meaning": "share of those stopped VMs that came back later"
+   },
+   "running_vms_min": {
+    "value": 227457,
+    "unit": "VMs",
+    "meaning": "fewest running VMs in any hour"
+   },
+   "running_vms_max": {
+    "value": 231665,
+    "unit": "VMs",
+    "meaning": "most running VMs in any hour"
+   },
+   "avg_cpu": {
+    "value": 9.69,
+    "unit": "%",
+    "meaning": "average CPU use of the running VMs"
+   },
+   "avg_cpu_change": {
+    "value": 0.08,
+    "unit": "change pp",
+    "meaning": "change in average CPU from the previous day, in percentage points"
+   },
+   "deployment_1_id": {
+    "value": "PoB8gEmQ",
+    "unit": "text",
+    "meaning": "deployment with the number 1 most missing readings on this day (shortened id)"
+   },
+   "deployment_1_missing": {
+    "value": 34234,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_1_share": {
+    "value": 14.3,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_2_id": {
+    "value": "8NleXF/w",
+    "unit": "text",
+    "meaning": "deployment with the number 2 most missing readings on this day (shortened id)"
+   },
+   "deployment_2_missing": {
+    "value": 23205,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_2_share": {
+    "value": 9.7,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_3_id": {
+    "value": "k+kQMvWQ",
+    "unit": "text",
+    "meaning": "deployment with the number 3 most missing readings on this day (shortened id)"
+   },
+   "deployment_3_missing": {
+    "value": 20489,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_3_share": {
+    "value": 8.5,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   }
+  },
+  "7": {
+   "missing_total": {
+    "value": 237984,
+    "unit": "readings",
+    "meaning": "missing readings during the day"
+   },
+   "missing_share": {
+    "value": 0.36,
+    "unit": "%",
+    "meaning": "missing readings as a share of the expected readings"
+   },
+   "missing_rank": {
+    "value": "25 of 30",
+    "unit": "text",
+    "meaning": "rank of the day by missing readings; 1 is the day with the most"
+   },
+   "missing_change": {
+    "value": -0.7,
+    "unit": "change %",
+    "meaning": "change in missing readings from the previous day"
+   },
+   "worst_hour": {
+    "value": "22:00",
+    "unit": "text",
+    "meaning": "hour with the most missing readings"
+   },
+   "worst_hour_missing": {
+    "value": 11504,
+    "unit": "readings",
+    "meaning": "missing readings in that hour"
+   },
+   "failure_hours": {
+    "value": 0,
+    "unit": "hours",
+    "meaning": "hours with a possible collection failure: an unusually large share of VMs stopped reporting"
+   },
+   "stopped_hour": {
+    "value": "16:00",
+    "unit": "text",
+    "meaning": "hour in which the largest share of VMs stopped reporting"
+   },
+   "stopped_vms": {
+    "value": 901,
+    "unit": "VMs",
+    "meaning": "VMs that stopped reporting in that hour"
+   },
+   "stopped_share": {
+    "value": 0.39,
+    "unit": "%",
+    "meaning": "the same as a share of running VMs"
+   },
+   "returned_share": {
+    "value": 100.0,
+    "unit": "%",
+    "meaning": "share of those stopped VMs that came back later"
+   },
+   "running_vms_min": {
+    "value": 228345,
+    "unit": "VMs",
+    "meaning": "fewest running VMs in any hour"
+   },
+   "running_vms_max": {
+    "value": 233180,
+    "unit": "VMs",
+    "meaning": "most running VMs in any hour"
+   },
+   "avg_cpu": {
+    "value": 9.7,
+    "unit": "%",
+    "meaning": "average CPU use of the running VMs"
+   },
+   "avg_cpu_change": {
+    "value": 0.01,
+    "unit": "change pp",
+    "meaning": "change in average CPU from the previous day, in percentage points"
+   },
+   "deployment_1_id": {
+    "value": "PoB8gEmQ",
+    "unit": "text",
+    "meaning": "deployment with the number 1 most missing readings on this day (shortened id)"
+   },
+   "deployment_1_missing": {
+    "value": 35245,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_1_share": {
+    "value": 14.8,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_2_id": {
+    "value": "k+kQMvWQ",
+    "unit": "text",
+    "meaning": "deployment with the number 2 most missing readings on this day (shortened id)"
+   },
+   "deployment_2_missing": {
+    "value": 21263,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_2_share": {
+    "value": 8.9,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_3_id": {
+    "value": "8NleXF/w",
+    "unit": "text",
+    "meaning": "deployment with the number 3 most missing readings on this day (shortened id)"
+   },
+   "deployment_3_missing": {
+    "value": 21074,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_3_share": {
+    "value": 8.9,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   }
+  },
+  "8": {
+   "missing_total": {
+    "value": 278566,
+    "unit": "readings",
+    "meaning": "missing readings during the day"
+   },
+   "missing_share": {
+    "value": 0.43,
+    "unit": "%",
+    "meaning": "missing readings as a share of the expected readings"
+   },
+   "missing_rank": {
+    "value": "19 of 30",
+    "unit": "text",
+    "meaning": "rank of the day by missing readings; 1 is the day with the most"
+   },
+   "missing_change": {
+    "value": 17.1,
+    "unit": "change %",
+    "meaning": "change in missing readings from the previous day"
+   },
+   "worst_hour": {
+    "value": "01:00",
+    "unit": "text",
+    "meaning": "hour with the most missing readings"
+   },
+   "worst_hour_missing": {
+    "value": 13006,
+    "unit": "readings",
+    "meaning": "missing readings in that hour"
+   },
+   "failure_hours": {
+    "value": 0,
+    "unit": "hours",
+    "meaning": "hours with a possible collection failure: an unusually large share of VMs stopped reporting"
+   },
+   "stopped_hour": {
+    "value": "03:00",
+    "unit": "text",
+    "meaning": "hour in which the largest share of VMs stopped reporting"
+   },
+   "stopped_vms": {
+    "value": 975,
+    "unit": "VMs",
+    "meaning": "VMs that stopped reporting in that hour"
+   },
+   "stopped_share": {
+    "value": 0.42,
+    "unit": "%",
+    "meaning": "the same as a share of running VMs"
+   },
+   "returned_share": {
+    "value": 100.0,
+    "unit": "%",
+    "meaning": "share of those stopped VMs that came back later"
+   },
+   "running_vms_min": {
+    "value": 226610,
+    "unit": "VMs",
+    "meaning": "fewest running VMs in any hour"
+   },
+   "running_vms_max": {
+    "value": 232153,
+    "unit": "VMs",
+    "meaning": "most running VMs in any hour"
+   },
+   "avg_cpu": {
+    "value": 9.23,
+    "unit": "%",
+    "meaning": "average CPU use of the running VMs"
+   },
+   "avg_cpu_change": {
+    "value": -0.47,
+    "unit": "change pp",
+    "meaning": "change in average CPU from the previous day, in percentage points"
+   },
+   "deployment_1_id": {
+    "value": "PoB8gEmQ",
+    "unit": "text",
+    "meaning": "deployment with the number 1 most missing readings on this day (shortened id)"
+   },
+   "deployment_1_missing": {
+    "value": 36374,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_1_share": {
+    "value": 13.1,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_2_id": {
+    "value": "Ppgp8VVw",
+    "unit": "text",
+    "meaning": "deployment with the number 2 most missing readings on this day (shortened id)"
+   },
+   "deployment_2_missing": {
+    "value": 21600,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_2_share": {
+    "value": 7.8,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_3_id": {
+    "value": "8NleXF/w",
+    "unit": "text",
+    "meaning": "deployment with the number 3 most missing readings on this day (shortened id)"
+   },
+   "deployment_3_missing": {
+    "value": 20796,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_3_share": {
+    "value": 7.5,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   }
+  },
+  "9": {
+   "missing_total": {
+    "value": 250229,
+    "unit": "readings",
+    "meaning": "missing readings during the day"
+   },
+   "missing_share": {
+    "value": 0.39,
+    "unit": "%",
+    "meaning": "missing readings as a share of the expected readings"
+   },
+   "missing_rank": {
+    "value": "23 of 30",
+    "unit": "text",
+    "meaning": "rank of the day by missing readings; 1 is the day with the most"
+   },
+   "missing_change": {
+    "value": -10.2,
+    "unit": "change %",
+    "meaning": "change in missing readings from the previous day"
+   },
+   "worst_hour": {
+    "value": "05:00",
+    "unit": "text",
+    "meaning": "hour with the most missing readings"
+   },
+   "worst_hour_missing": {
+    "value": 11929,
+    "unit": "readings",
+    "meaning": "missing readings in that hour"
+   },
+   "failure_hours": {
+    "value": 0,
+    "unit": "hours",
+    "meaning": "hours with a possible collection failure: an unusually large share of VMs stopped reporting"
+   },
+   "stopped_hour": {
+    "value": "01:00",
+    "unit": "text",
+    "meaning": "hour in which the largest share of VMs stopped reporting"
+   },
+   "stopped_vms": {
+    "value": 757,
+    "unit": "VMs",
+    "meaning": "VMs that stopped reporting in that hour"
+   },
+   "stopped_share": {
+    "value": 0.33,
+    "unit": "%",
+    "meaning": "the same as a share of running VMs"
+   },
+   "returned_share": {
+    "value": 100.0,
+    "unit": "%",
+    "meaning": "share of those stopped VMs that came back later"
+   },
+   "running_vms_min": {
+    "value": 226282,
+    "unit": "VMs",
+    "meaning": "fewest running VMs in any hour"
+   },
+   "running_vms_max": {
+    "value": 228743,
+    "unit": "VMs",
+    "meaning": "most running VMs in any hour"
+   },
+   "avg_cpu": {
+    "value": 9.22,
+    "unit": "%",
+    "meaning": "average CPU use of the running VMs"
+   },
+   "avg_cpu_change": {
+    "value": -0.01,
+    "unit": "change pp",
+    "meaning": "change in average CPU from the previous day, in percentage points"
+   },
+   "deployment_1_id": {
+    "value": "PoB8gEmQ",
+    "unit": "text",
+    "meaning": "deployment with the number 1 most missing readings on this day (shortened id)"
+   },
+   "deployment_1_missing": {
+    "value": 35967,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_1_share": {
+    "value": 14.4,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_2_id": {
+    "value": "Ppgp8VVw",
+    "unit": "text",
+    "meaning": "deployment with the number 2 most missing readings on this day (shortened id)"
+   },
+   "deployment_2_missing": {
+    "value": 21600,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_2_share": {
+    "value": 8.6,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_3_id": {
+    "value": "k+kQMvWQ",
+    "unit": "text",
+    "meaning": "deployment with the number 3 most missing readings on this day (shortened id)"
+   },
+   "deployment_3_missing": {
+    "value": 19940,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_3_share": {
+    "value": 8.0,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   }
+  },
+  "10": {
+   "missing_total": {
+    "value": 262923,
+    "unit": "readings",
+    "meaning": "missing readings during the day"
+   },
+   "missing_share": {
+    "value": 0.41,
+    "unit": "%",
+    "meaning": "missing readings as a share of the expected readings"
+   },
+   "missing_rank": {
+    "value": "21 of 30",
+    "unit": "text",
+    "meaning": "rank of the day by missing readings; 1 is the day with the most"
+   },
+   "missing_change": {
+    "value": 5.1,
+    "unit": "change %",
+    "meaning": "change in missing readings from the previous day"
+   },
+   "worst_hour": {
+    "value": "23:00",
+    "unit": "text",
+    "meaning": "hour with the most missing readings"
+   },
+   "worst_hour_missing": {
+    "value": 12743,
+    "unit": "readings",
+    "meaning": "missing readings in that hour"
+   },
+   "failure_hours": {
+    "value": 0,
+    "unit": "hours",
+    "meaning": "hours with a possible collection failure: an unusually large share of VMs stopped reporting"
+   },
+   "stopped_hour": {
+    "value": "22:00",
+    "unit": "text",
+    "meaning": "hour in which the largest share of VMs stopped reporting"
+   },
+   "stopped_vms": {
+    "value": 861,
+    "unit": "VMs",
+    "meaning": "VMs that stopped reporting in that hour"
+   },
+   "stopped_share": {
+    "value": 0.38,
+    "unit": "%",
+    "meaning": "the same as a share of running VMs"
+   },
+   "returned_share": {
+    "value": 100.0,
+    "unit": "%",
+    "meaning": "share of those stopped VMs that came back later"
+   },
+   "running_vms_min": {
+    "value": 225801,
+    "unit": "VMs",
+    "meaning": "fewest running VMs in any hour"
+   },
+   "running_vms_max": {
+    "value": 229823,
+    "unit": "VMs",
+    "meaning": "most running VMs in any hour"
+   },
+   "avg_cpu": {
+    "value": 9.73,
+    "unit": "%",
+    "meaning": "average CPU use of the running VMs"
+   },
+   "avg_cpu_change": {
+    "value": 0.51,
+    "unit": "change pp",
+    "meaning": "change in average CPU from the previous day, in percentage points"
+   },
+   "deployment_1_id": {
+    "value": "PoB8gEmQ",
+    "unit": "text",
+    "meaning": "deployment with the number 1 most missing readings on this day (shortened id)"
+   },
+   "deployment_1_missing": {
+    "value": 29754,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_1_share": {
+    "value": 11.3,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_2_id": {
+    "value": "Ppgp8VVw",
+    "unit": "text",
+    "meaning": "deployment with the number 2 most missing readings on this day (shortened id)"
+   },
+   "deployment_2_missing": {
+    "value": 21600,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_2_share": {
+    "value": 8.2,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_3_id": {
+    "value": "k+kQMvWQ",
+    "unit": "text",
+    "meaning": "deployment with the number 3 most missing readings on this day (shortened id)"
+   },
+   "deployment_3_missing": {
+    "value": 21190,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_3_share": {
+    "value": 8.1,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   }
+  },
+  "11": {
+   "missing_total": {
+    "value": 285898,
+    "unit": "readings",
+    "meaning": "missing readings during the day"
+   },
+   "missing_share": {
+    "value": 0.44,
+    "unit": "%",
+    "meaning": "missing readings as a share of the expected readings"
+   },
+   "missing_rank": {
+    "value": "18 of 30",
+    "unit": "text",
+    "meaning": "rank of the day by missing readings; 1 is the day with the most"
+   },
+   "missing_change": {
+    "value": 8.7,
+    "unit": "change %",
+    "meaning": "change in missing readings from the previous day"
+   },
+   "worst_hour": {
+    "value": "23:00",
+    "unit": "text",
+    "meaning": "hour with the most missing readings"
+   },
+   "worst_hour_missing": {
+    "value": 14567,
+    "unit": "readings",
+    "meaning": "missing readings in that hour"
+   },
+   "failure_hours": {
+    "value": 0,
+    "unit": "hours",
+    "meaning": "hours with a possible collection failure: an unusually large share of VMs stopped reporting"
+   },
+   "stopped_hour": {
+    "value": "22:00",
+    "unit": "text",
+    "meaning": "hour in which the largest share of VMs stopped reporting"
+   },
+   "stopped_vms": {
+    "value": 868,
+    "unit": "VMs",
+    "meaning": "VMs that stopped reporting in that hour"
+   },
+   "stopped_share": {
+    "value": 0.38,
+    "unit": "%",
+    "meaning": "the same as a share of running VMs"
+   },
+   "returned_share": {
+    "value": 100.0,
+    "unit": "%",
+    "meaning": "share of those stopped VMs that came back later"
+   },
+   "running_vms_min": {
+    "value": 225358,
+    "unit": "VMs",
+    "meaning": "fewest running VMs in any hour"
+   },
+   "running_vms_max": {
+    "value": 230123,
+    "unit": "VMs",
+    "meaning": "most running VMs in any hour"
+   },
+   "avg_cpu": {
+    "value": 9.75,
+    "unit": "%",
+    "meaning": "average CPU use of the running VMs"
+   },
+   "avg_cpu_change": {
+    "value": 0.02,
+    "unit": "change pp",
+    "meaning": "change in average CPU from the previous day, in percentage points"
+   },
+   "deployment_1_id": {
+    "value": "PoB8gEmQ",
+    "unit": "text",
+    "meaning": "deployment with the number 1 most missing readings on this day (shortened id)"
+   },
+   "deployment_1_missing": {
+    "value": 37733,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_1_share": {
+    "value": 13.2,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_2_id": {
+    "value": "Ppgp8VVw",
+    "unit": "text",
+    "meaning": "deployment with the number 2 most missing readings on this day (shortened id)"
+   },
+   "deployment_2_missing": {
+    "value": 21600,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_2_share": {
+    "value": 7.6,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_3_id": {
+    "value": "8NleXF/w",
+    "unit": "text",
+    "meaning": "deployment with the number 3 most missing readings on this day (shortened id)"
+   },
+   "deployment_3_missing": {
+    "value": 21329,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_3_share": {
+    "value": 7.5,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   }
+  },
+  "12": {
+   "missing_total": {
+    "value": 340601,
+    "unit": "readings",
+    "meaning": "missing readings during the day"
+   },
+   "missing_share": {
+    "value": 0.53,
+    "unit": "%",
+    "meaning": "missing readings as a share of the expected readings"
+   },
+   "missing_rank": {
+    "value": "11 of 30",
+    "unit": "text",
+    "meaning": "rank of the day by missing readings; 1 is the day with the most"
+   },
+   "missing_change": {
+    "value": 19.1,
+    "unit": "change %",
+    "meaning": "change in missing readings from the previous day"
+   },
+   "worst_hour": {
+    "value": "01:00",
+    "unit": "text",
+    "meaning": "hour with the most missing readings"
+   },
+   "worst_hour_missing": {
+    "value": 16989,
+    "unit": "readings",
+    "meaning": "missing readings in that hour"
+   },
+   "failure_hours": {
+    "value": 0,
+    "unit": "hours",
+    "meaning": "hours with a possible collection failure: an unusually large share of VMs stopped reporting"
+   },
+   "stopped_hour": {
+    "value": "01:00",
+    "unit": "text",
+    "meaning": "hour in which the largest share of VMs stopped reporting"
+   },
+   "stopped_vms": {
+    "value": 1611,
+    "unit": "VMs",
+    "meaning": "VMs that stopped reporting in that hour"
+   },
+   "stopped_share": {
+    "value": 0.7,
+    "unit": "%",
+    "meaning": "the same as a share of running VMs"
+   },
+   "returned_share": {
+    "value": 100.0,
+    "unit": "%",
+    "meaning": "share of those stopped VMs that came back later"
+   },
+   "running_vms_min": {
+    "value": 224765,
+    "unit": "VMs",
+    "meaning": "fewest running VMs in any hour"
+   },
+   "running_vms_max": {
+    "value": 230632,
+    "unit": "VMs",
+    "meaning": "most running VMs in any hour"
+   },
+   "avg_cpu": {
+    "value": 9.81,
+    "unit": "%",
+    "meaning": "average CPU use of the running VMs"
+   },
+   "avg_cpu_change": {
+    "value": 0.06,
+    "unit": "change pp",
+    "meaning": "change in average CPU from the previous day, in percentage points"
+   },
+   "deployment_1_id": {
+    "value": "vUY6x4Gw",
+    "unit": "text",
+    "meaning": "deployment with the number 1 most missing readings on this day (shortened id)"
+   },
+   "deployment_1_missing": {
+    "value": 45321,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_1_share": {
+    "value": 13.3,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_2_id": {
+    "value": "PoB8gEmQ",
+    "unit": "text",
+    "meaning": "deployment with the number 2 most missing readings on this day (shortened id)"
+   },
+   "deployment_2_missing": {
+    "value": 37012,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_2_share": {
+    "value": 10.9,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_3_id": {
+    "value": "bOHLFSjA",
+    "unit": "text",
+    "meaning": "deployment with the number 3 most missing readings on this day (shortened id)"
+   },
+   "deployment_3_missing": {
+    "value": 20507,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_3_share": {
+    "value": 6.0,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   }
+  },
+  "13": {
+   "missing_total": {
+    "value": 265227,
+    "unit": "readings",
+    "meaning": "missing readings during the day"
+   },
+   "missing_share": {
+    "value": 0.41,
+    "unit": "%",
+    "meaning": "missing readings as a share of the expected readings"
+   },
+   "missing_rank": {
+    "value": "20 of 30",
+    "unit": "text",
+    "meaning": "rank of the day by missing readings; 1 is the day with the most"
+   },
+   "missing_change": {
+    "value": -22.1,
+    "unit": "change %",
+    "meaning": "change in missing readings from the previous day"
+   },
+   "worst_hour": {
+    "value": "22:00",
+    "unit": "text",
+    "meaning": "hour with the most missing readings"
+   },
+   "worst_hour_missing": {
+    "value": 14286,
+    "unit": "readings",
+    "meaning": "missing readings in that hour"
+   },
+   "failure_hours": {
+    "value": 0,
+    "unit": "hours",
+    "meaning": "hours with a possible collection failure: an unusually large share of VMs stopped reporting"
+   },
+   "stopped_hour": {
+    "value": "17:00",
+    "unit": "text",
+    "meaning": "hour in which the largest share of VMs stopped reporting"
+   },
+   "stopped_vms": {
+    "value": 858,
+    "unit": "VMs",
+    "meaning": "VMs that stopped reporting in that hour"
+   },
+   "stopped_share": {
+    "value": 0.37,
+    "unit": "%",
+    "meaning": "the same as a share of running VMs"
+   },
+   "returned_share": {
+    "value": 100.0,
+    "unit": "%",
+    "meaning": "share of those stopped VMs that came back later"
+   },
+   "running_vms_min": {
+    "value": 227387,
+    "unit": "VMs",
+    "meaning": "fewest running VMs in any hour"
+   },
+   "running_vms_max": {
+    "value": 230579,
+    "unit": "VMs",
+    "meaning": "most running VMs in any hour"
+   },
+   "avg_cpu": {
+    "value": 9.7,
+    "unit": "%",
+    "meaning": "average CPU use of the running VMs"
+   },
+   "avg_cpu_change": {
+    "value": -0.11,
+    "unit": "change pp",
+    "meaning": "change in average CPU from the previous day, in percentage points"
+   },
+   "deployment_1_id": {
+    "value": "PoB8gEmQ",
+    "unit": "text",
+    "meaning": "deployment with the number 1 most missing readings on this day (shortened id)"
+   },
+   "deployment_1_missing": {
+    "value": 36919,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_1_share": {
+    "value": 13.9,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_2_id": {
+    "value": "k+kQMvWQ",
+    "unit": "text",
+    "meaning": "deployment with the number 2 most missing readings on this day (shortened id)"
+   },
+   "deployment_2_missing": {
+    "value": 20685,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_2_share": {
+    "value": 7.8,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_3_id": {
+    "value": "sFm30SKw",
+    "unit": "text",
+    "meaning": "deployment with the number 3 most missing readings on this day (shortened id)"
+   },
+   "deployment_3_missing": {
+    "value": 14688,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_3_share": {
+    "value": 5.5,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   }
+  },
+  "14": {
+   "missing_total": {
+    "value": 328023,
+    "unit": "readings",
+    "meaning": "missing readings during the day"
+   },
+   "missing_share": {
+    "value": 0.5,
+    "unit": "%",
+    "meaning": "missing readings as a share of the expected readings"
+   },
+   "missing_rank": {
+    "value": "14 of 30",
+    "unit": "text",
+    "meaning": "rank of the day by missing readings; 1 is the day with the most"
+   },
+   "missing_change": {
+    "value": 23.7,
+    "unit": "change %",
+    "meaning": "change in missing readings from the previous day"
+   },
+   "worst_hour": {
+    "value": "17:00",
+    "unit": "text",
+    "meaning": "hour with the most missing readings"
+   },
+   "worst_hour_missing": {
+    "value": 14889,
+    "unit": "readings",
+    "meaning": "missing readings in that hour"
+   },
+   "failure_hours": {
+    "value": 0,
+    "unit": "hours",
+    "meaning": "hours with a possible collection failure: an unusually large share of VMs stopped reporting"
+   },
+   "stopped_hour": {
+    "value": "16:00",
+    "unit": "text",
+    "meaning": "hour in which the largest share of VMs stopped reporting"
+   },
+   "stopped_vms": {
+    "value": 880,
+    "unit": "VMs",
+    "meaning": "VMs that stopped reporting in that hour"
+   },
+   "stopped_share": {
+    "value": 0.39,
+    "unit": "%",
+    "meaning": "the same as a share of running VMs"
+   },
+   "returned_share": {
+    "value": 100.0,
+    "unit": "%",
+    "meaning": "share of those stopped VMs that came back later"
+   },
+   "running_vms_min": {
+    "value": 226367,
+    "unit": "VMs",
+    "meaning": "fewest running VMs in any hour"
+   },
+   "running_vms_max": {
+    "value": 230813,
+    "unit": "VMs",
+    "meaning": "most running VMs in any hour"
+   },
+   "avg_cpu": {
+    "value": 9.57,
+    "unit": "%",
+    "meaning": "average CPU use of the running VMs"
+   },
+   "avg_cpu_change": {
+    "value": -0.13,
+    "unit": "change pp",
+    "meaning": "change in average CPU from the previous day, in percentage points"
+   },
+   "deployment_1_id": {
+    "value": "vUY6x4Gw",
+    "unit": "text",
+    "meaning": "deployment with the number 1 most missing readings on this day (shortened id)"
+   },
+   "deployment_1_missing": {
+    "value": 55584,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_1_share": {
+    "value": 16.9,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_2_id": {
+    "value": "PoB8gEmQ",
+    "unit": "text",
+    "meaning": "deployment with the number 2 most missing readings on this day (shortened id)"
+   },
+   "deployment_2_missing": {
+    "value": 36309,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_2_share": {
+    "value": 11.1,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_3_id": {
+    "value": "bOHLFSjA",
+    "unit": "text",
+    "meaning": "deployment with the number 3 most missing readings on this day (shortened id)"
+   },
+   "deployment_3_missing": {
+    "value": 28224,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_3_share": {
+    "value": 8.6,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   }
+  },
+  "15": {
+   "missing_total": {
+    "value": 308572,
+    "unit": "readings",
+    "meaning": "missing readings during the day"
+   },
+   "missing_share": {
+    "value": 0.48,
+    "unit": "%",
+    "meaning": "missing readings as a share of the expected readings"
+   },
+   "missing_rank": {
+    "value": "15 of 30",
+    "unit": "text",
+    "meaning": "rank of the day by missing readings; 1 is the day with the most"
+   },
+   "missing_change": {
+    "value": -5.9,
+    "unit": "change %",
+    "meaning": "change in missing readings from the previous day"
+   },
+   "worst_hour": {
+    "value": "23:00",
+    "unit": "text",
+    "meaning": "hour with the most missing readings"
+   },
+   "worst_hour_missing": {
+    "value": 13709,
+    "unit": "readings",
+    "meaning": "missing readings in that hour"
+   },
+   "failure_hours": {
+    "value": 0,
+    "unit": "hours",
+    "meaning": "hours with a possible collection failure: an unusually large share of VMs stopped reporting"
+   },
+   "stopped_hour": {
+    "value": "23:00",
+    "unit": "text",
+    "meaning": "hour in which the largest share of VMs stopped reporting"
+   },
+   "stopped_vms": {
+    "value": 608,
+    "unit": "VMs",
+    "meaning": "VMs that stopped reporting in that hour"
+   },
+   "stopped_share": {
+    "value": 0.27,
+    "unit": "%",
+    "meaning": "the same as a share of running VMs"
+   },
+   "returned_share": {
+    "value": 100.0,
+    "unit": "%",
+    "meaning": "share of those stopped VMs that came back later"
+   },
+   "running_vms_min": {
+    "value": 225129,
+    "unit": "VMs",
+    "meaning": "fewest running VMs in any hour"
+   },
+   "running_vms_max": {
+    "value": 229648,
+    "unit": "VMs",
+    "meaning": "most running VMs in any hour"
+   },
+   "avg_cpu": {
+    "value": 9.29,
+    "unit": "%",
+    "meaning": "average CPU use of the running VMs"
+   },
+   "avg_cpu_change": {
+    "value": -0.28,
+    "unit": "change pp",
+    "meaning": "change in average CPU from the previous day, in percentage points"
+   },
+   "deployment_1_id": {
+    "value": "vUY6x4Gw",
+    "unit": "text",
+    "meaning": "deployment with the number 1 most missing readings on this day (shortened id)"
+   },
+   "deployment_1_missing": {
+    "value": 55584,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_1_share": {
+    "value": 18.0,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_2_id": {
+    "value": "PoB8gEmQ",
+    "unit": "text",
+    "meaning": "deployment with the number 2 most missing readings on this day (shortened id)"
+   },
+   "deployment_2_missing": {
+    "value": 35111,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_2_share": {
+    "value": 11.4,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_3_id": {
+    "value": "bOHLFSjA",
+    "unit": "text",
+    "meaning": "deployment with the number 3 most missing readings on this day (shortened id)"
+   },
+   "deployment_3_missing": {
+    "value": 28224,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_3_share": {
+    "value": 9.1,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   }
+  },
+  "16": {
+   "missing_total": {
+    "value": 304000,
+    "unit": "readings",
+    "meaning": "missing readings during the day"
+   },
+   "missing_share": {
+    "value": 0.47,
+    "unit": "%",
+    "meaning": "missing readings as a share of the expected readings"
+   },
+   "missing_rank": {
+    "value": "16 of 30",
+    "unit": "text",
+    "meaning": "rank of the day by missing readings; 1 is the day with the most"
+   },
+   "missing_change": {
+    "value": -1.5,
+    "unit": "change %",
+    "meaning": "change in missing readings from the previous day"
+   },
+   "worst_hour": {
+    "value": "13:00",
+    "unit": "text",
+    "meaning": "hour with the most missing readings"
+   },
+   "worst_hour_missing": {
+    "value": 13920,
+    "unit": "readings",
+    "meaning": "missing readings in that hour"
+   },
+   "failure_hours": {
+    "value": 0,
+    "unit": "hours",
+    "meaning": "hours with a possible collection failure: an unusually large share of VMs stopped reporting"
+   },
+   "stopped_hour": {
+    "value": "13:00",
+    "unit": "text",
+    "meaning": "hour in which the largest share of VMs stopped reporting"
+   },
+   "stopped_vms": {
+    "value": 687,
+    "unit": "VMs",
+    "meaning": "VMs that stopped reporting in that hour"
+   },
+   "stopped_share": {
+    "value": 0.3,
+    "unit": "%",
+    "meaning": "the same as a share of running VMs"
+   },
+   "returned_share": {
+    "value": 100.0,
+    "unit": "%",
+    "meaning": "share of those stopped VMs that came back later"
+   },
+   "running_vms_min": {
+    "value": 225716,
+    "unit": "VMs",
+    "meaning": "fewest running VMs in any hour"
+   },
+   "running_vms_max": {
+    "value": 228091,
+    "unit": "VMs",
+    "meaning": "most running VMs in any hour"
+   },
+   "avg_cpu": {
+    "value": 9.12,
+    "unit": "%",
+    "meaning": "average CPU use of the running VMs"
+   },
+   "avg_cpu_change": {
+    "value": -0.17,
+    "unit": "change pp",
+    "meaning": "change in average CPU from the previous day, in percentage points"
+   },
+   "deployment_1_id": {
+    "value": "vUY6x4Gw",
+    "unit": "text",
+    "meaning": "deployment with the number 1 most missing readings on this day (shortened id)"
+   },
+   "deployment_1_missing": {
+    "value": 55584,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_1_share": {
+    "value": 18.3,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_2_id": {
+    "value": "bOHLFSjA",
+    "unit": "text",
+    "meaning": "deployment with the number 2 most missing readings on this day (shortened id)"
+   },
+   "deployment_2_missing": {
+    "value": 28224,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_2_share": {
+    "value": 9.3,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_3_id": {
+    "value": "PoB8gEmQ",
+    "unit": "text",
+    "meaning": "deployment with the number 3 most missing readings on this day (shortened id)"
+   },
+   "deployment_3_missing": {
+    "value": 25999,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_3_share": {
+    "value": 8.6,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   }
+  },
+  "17": {
+   "missing_total": {
+    "value": 336546,
+    "unit": "readings",
+    "meaning": "missing readings during the day"
+   },
+   "missing_share": {
+    "value": 0.51,
+    "unit": "%",
+    "meaning": "missing readings as a share of the expected readings"
+   },
+   "missing_rank": {
+    "value": "12 of 30",
+    "unit": "text",
+    "meaning": "rank of the day by missing readings; 1 is the day with the most"
+   },
+   "missing_change": {
+    "value": 10.7,
+    "unit": "change %",
+    "meaning": "change in missing readings from the previous day"
+   },
+   "worst_hour": {
+    "value": "07:00",
+    "unit": "text",
+    "meaning": "hour with the most missing readings"
+   },
+   "worst_hour_missing": {
+    "value": 15318,
+    "unit": "readings",
+    "meaning": "missing readings in that hour"
+   },
+   "failure_hours": {
+    "value": 0,
+    "unit": "hours",
+    "meaning": "hours with a possible collection failure: an unusually large share of VMs stopped reporting"
+   },
+   "stopped_hour": {
+    "value": "07:00",
+    "unit": "text",
+    "meaning": "hour in which the largest share of VMs stopped reporting"
+   },
+   "stopped_vms": {
+    "value": 924,
+    "unit": "VMs",
+    "meaning": "VMs that stopped reporting in that hour"
+   },
+   "stopped_share": {
+    "value": 0.41,
+    "unit": "%",
+    "meaning": "the same as a share of running VMs"
+   },
+   "returned_share": {
+    "value": 100.0,
+    "unit": "%",
+    "meaning": "share of those stopped VMs that came back later"
+   },
+   "running_vms_min": {
+    "value": 227073,
+    "unit": "VMs",
+    "meaning": "fewest running VMs in any hour"
+   },
+   "running_vms_max": {
+    "value": 233619,
+    "unit": "VMs",
+    "meaning": "most running VMs in any hour"
+   },
+   "avg_cpu": {
+    "value": 9.65,
+    "unit": "%",
+    "meaning": "average CPU use of the running VMs"
+   },
+   "avg_cpu_change": {
+    "value": 0.53,
+    "unit": "change pp",
+    "meaning": "change in average CPU from the previous day, in percentage points"
+   },
+   "deployment_1_id": {
+    "value": "vUY6x4Gw",
+    "unit": "text",
+    "meaning": "deployment with the number 1 most missing readings on this day (shortened id)"
+   },
+   "deployment_1_missing": {
+    "value": 55584,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_1_share": {
+    "value": 16.5,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_2_id": {
+    "value": "PoB8gEmQ",
+    "unit": "text",
+    "meaning": "deployment with the number 2 most missing readings on this day (shortened id)"
+   },
+   "deployment_2_missing": {
+    "value": 34732,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_2_share": {
+    "value": 10.3,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_3_id": {
+    "value": "bOHLFSjA",
+    "unit": "text",
+    "meaning": "deployment with the number 3 most missing readings on this day (shortened id)"
+   },
+   "deployment_3_missing": {
+    "value": 28224,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_3_share": {
+    "value": 8.4,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   }
+  },
+  "18": {
+   "missing_total": {
+    "value": 364023,
+    "unit": "readings",
+    "meaning": "missing readings during the day"
+   },
+   "missing_share": {
+    "value": 0.55,
+    "unit": "%",
+    "meaning": "missing readings as a share of the expected readings"
+   },
+   "missing_rank": {
+    "value": "5 of 30",
+    "unit": "text",
+    "meaning": "rank of the day by missing readings; 1 is the day with the most"
+   },
+   "missing_change": {
+    "value": 8.2,
+    "unit": "change %",
+    "meaning": "change in missing readings from the previous day"
+   },
+   "worst_hour": {
+    "value": "20:00",
+    "unit": "text",
+    "meaning": "hour with the most missing readings"
+   },
+   "worst_hour_missing": {
+    "value": 38813,
+    "unit": "readings",
+    "meaning": "missing readings in that hour"
+   },
+   "failure_hours": {
+    "value": 1,
+    "unit": "hours",
+    "meaning": "hours with a possible collection failure: an unusually large share of VMs stopped reporting"
+   },
+   "failure_hours_when": {
+    "value": "20:00-20:59",
+    "unit": "text",
+    "meaning": "when those hours were"
+   },
+   "stopped_hour": {
+    "value": "20:00",
+    "unit": "text",
+    "meaning": "hour in which the largest share of VMs stopped reporting"
+   },
+   "stopped_vms": {
+    "value": 19800,
+    "unit": "VMs",
+    "meaning": "VMs that stopped reporting in that hour"
+   },
+   "stopped_share": {
+    "value": 8.45,
+    "unit": "%",
+    "meaning": "the same as a share of running VMs"
+   },
+   "returned_share": {
+    "value": 100.0,
+    "unit": "%",
+    "meaning": "share of those stopped VMs that came back later"
+   },
+   "running_vms_min": {
+    "value": 229110,
+    "unit": "VMs",
+    "meaning": "fewest running VMs in any hour"
+   },
+   "running_vms_max": {
+    "value": 234512,
+    "unit": "VMs",
+    "meaning": "most running VMs in any hour"
+   },
+   "avg_cpu": {
+    "value": 9.81,
+    "unit": "%",
+    "meaning": "average CPU use of the running VMs"
+   },
+   "avg_cpu_change": {
+    "value": 0.16,
+    "unit": "change pp",
+    "meaning": "change in average CPU from the previous day, in percentage points"
+   },
+   "deployment_1_id": {
+    "value": "vUY6x4Gw",
+    "unit": "text",
+    "meaning": "deployment with the number 1 most missing readings on this day (shortened id)"
+   },
+   "deployment_1_missing": {
+    "value": 49760,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_1_share": {
+    "value": 13.7,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_2_id": {
+    "value": "PoB8gEmQ",
+    "unit": "text",
+    "meaning": "deployment with the number 2 most missing readings on this day (shortened id)"
+   },
+   "deployment_2_missing": {
+    "value": 34624,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_2_share": {
+    "value": 9.5,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_3_id": {
+    "value": "bOHLFSjA",
+    "unit": "text",
+    "meaning": "deployment with the number 3 most missing readings on this day (shortened id)"
+   },
+   "deployment_3_missing": {
+    "value": 25213,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_3_share": {
+    "value": 6.9,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   }
+  },
+  "19": {
+   "missing_total": {
+    "value": 296327,
+    "unit": "readings",
+    "meaning": "missing readings during the day"
+   },
+   "missing_share": {
+    "value": 0.45,
+    "unit": "%",
+    "meaning": "missing readings as a share of the expected readings"
+   },
+   "missing_rank": {
+    "value": "17 of 30",
+    "unit": "text",
+    "meaning": "rank of the day by missing readings; 1 is the day with the most"
+   },
+   "missing_change": {
+    "value": -18.6,
+    "unit": "change %",
+    "meaning": "change in missing readings from the previous day"
+   },
+   "worst_hour": {
+    "value": "16:00",
+    "unit": "text",
+    "meaning": "hour with the most missing readings"
+   },
+   "worst_hour_missing": {
+    "value": 14302,
+    "unit": "readings",
+    "meaning": "missing readings in that hour"
+   },
+   "failure_hours": {
+    "value": 0,
+    "unit": "hours",
+    "meaning": "hours with a possible collection failure: an unusually large share of VMs stopped reporting"
+   },
+   "stopped_hour": {
+    "value": "16:00",
+    "unit": "text",
+    "meaning": "hour in which the largest share of VMs stopped reporting"
+   },
+   "stopped_vms": {
+    "value": 1127,
+    "unit": "VMs",
+    "meaning": "VMs that stopped reporting in that hour"
+   },
+   "stopped_share": {
+    "value": 0.49,
+    "unit": "%",
+    "meaning": "the same as a share of running VMs"
+   },
+   "returned_share": {
+    "value": 100.0,
+    "unit": "%",
+    "meaning": "share of those stopped VMs that came back later"
+   },
+   "running_vms_min": {
+    "value": 227307,
+    "unit": "VMs",
+    "meaning": "fewest running VMs in any hour"
+   },
+   "running_vms_max": {
+    "value": 235051,
+    "unit": "VMs",
+    "meaning": "most running VMs in any hour"
+   },
+   "avg_cpu": {
+    "value": 9.95,
+    "unit": "%",
+    "meaning": "average CPU use of the running VMs"
+   },
+   "avg_cpu_change": {
+    "value": 0.14,
+    "unit": "change pp",
+    "meaning": "change in average CPU from the previous day, in percentage points"
+   },
+   "deployment_1_id": {
+    "value": "PoB8gEmQ",
+    "unit": "text",
+    "meaning": "deployment with the number 1 most missing readings on this day (shortened id)"
+   },
+   "deployment_1_missing": {
+    "value": 34574,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_1_share": {
+    "value": 11.7,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_2_id": {
+    "value": "ePlGO2lQ",
+    "unit": "text",
+    "meaning": "deployment with the number 2 most missing readings on this day (shortened id)"
+   },
+   "deployment_2_missing": {
+    "value": 25344,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_2_share": {
+    "value": 8.6,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_3_id": {
+    "value": "k+kQMvWQ",
+    "unit": "text",
+    "meaning": "deployment with the number 3 most missing readings on this day (shortened id)"
+   },
+   "deployment_3_missing": {
+    "value": 19967,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_3_share": {
+    "value": 6.7,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   }
+  },
+  "20": {
+   "missing_total": {
+    "value": 368329,
+    "unit": "readings",
+    "meaning": "missing readings during the day"
+   },
+   "missing_share": {
+    "value": 0.56,
+    "unit": "%",
+    "meaning": "missing readings as a share of the expected readings"
+   },
+   "missing_rank": {
+    "value": "4 of 30",
+    "unit": "text",
+    "meaning": "rank of the day by missing readings; 1 is the day with the most"
+   },
+   "missing_change": {
+    "value": 24.3,
+    "unit": "change %",
+    "meaning": "change in missing readings from the previous day"
+   },
+   "worst_hour": {
+    "value": "23:00",
+    "unit": "text",
+    "meaning": "hour with the most missing readings"
+   },
+   "worst_hour_missing": {
+    "value": 23466,
+    "unit": "readings",
+    "meaning": "missing readings in that hour"
+   },
+   "failure_hours": {
+    "value": 21,
+    "unit": "hours",
+    "meaning": "hours with a possible collection failure: an unusually large share of VMs stopped reporting"
+   },
+   "failure_hours_when": {
+    "value": "03:00-23:59",
+    "unit": "text",
+    "meaning": "when those hours were"
+   },
+   "stopped_hour": {
+    "value": "23:00",
+    "unit": "text",
+    "meaning": "hour in which the largest share of VMs stopped reporting"
+   },
+   "stopped_vms": {
+    "value": 4964,
+    "unit": "VMs",
+    "meaning": "VMs that stopped reporting in that hour"
+   },
+   "stopped_share": {
+    "value": 2.15,
+    "unit": "%",
+    "meaning": "the same as a share of running VMs"
+   },
+   "returned_share": {
+    "value": 100.0,
+    "unit": "%",
+    "meaning": "share of those stopped VMs that came back later"
+   },
+   "running_vms_min": {
+    "value": 226881,
+    "unit": "VMs",
+    "meaning": "fewest running VMs in any hour"
+   },
+   "running_vms_max": {
+    "value": 231413,
+    "unit": "VMs",
+    "meaning": "most running VMs in any hour"
+   },
+   "avg_cpu": {
+    "value": 10.04,
+    "unit": "%",
+    "meaning": "average CPU use of the running VMs"
+   },
+   "avg_cpu_change": {
+    "value": 0.09,
+    "unit": "change pp",
+    "meaning": "change in average CPU from the previous day, in percentage points"
+   },
+   "deployment_1_id": {
+    "value": "PoB8gEmQ",
+    "unit": "text",
+    "meaning": "deployment with the number 1 most missing readings on this day (shortened id)"
+   },
+   "deployment_1_missing": {
+    "value": 31444,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_1_share": {
+    "value": 8.5,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_2_id": {
+    "value": "k+kQMvWQ",
+    "unit": "text",
+    "meaning": "deployment with the number 2 most missing readings on this day (shortened id)"
+   },
+   "deployment_2_missing": {
+    "value": 18054,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_2_share": {
+    "value": 4.9,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_3_id": {
+    "value": "jQKpHY3A",
+    "unit": "text",
+    "meaning": "deployment with the number 3 most missing readings on this day (shortened id)"
+   },
+   "deployment_3_missing": {
+    "value": 13824,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_3_share": {
+    "value": 3.8,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   }
+  },
+  "21": {
+   "missing_total": {
+    "value": 441199,
+    "unit": "readings",
+    "meaning": "missing readings during the day"
+   },
+   "missing_share": {
+    "value": 0.68,
+    "unit": "%",
+    "meaning": "missing readings as a share of the expected readings"
+   },
+   "missing_rank": {
+    "value": "2 of 30",
+    "unit": "text",
+    "meaning": "rank of the day by missing readings; 1 is the day with the most"
+   },
+   "missing_change": {
+    "value": 19.8,
+    "unit": "change %",
+    "meaning": "change in missing readings from the previous day"
+   },
+   "worst_hour": {
+    "value": "03:00",
+    "unit": "text",
+    "meaning": "hour with the most missing readings"
+   },
+   "worst_hour_missing": {
+    "value": 23353,
+    "unit": "readings",
+    "meaning": "missing readings in that hour"
+   },
+   "failure_hours": {
+    "value": 11,
+    "unit": "hours",
+    "meaning": "hours with a possible collection failure: an unusually large share of VMs stopped reporting"
+   },
+   "failure_hours_when": {
+    "value": "00:00-10:59",
+    "unit": "text",
+    "meaning": "when those hours were"
+   },
+   "stopped_hour": {
+    "value": "03:00",
+    "unit": "text",
+    "meaning": "hour in which the largest share of VMs stopped reporting"
+   },
+   "stopped_vms": {
+    "value": 4880,
+    "unit": "VMs",
+    "meaning": "VMs that stopped reporting in that hour"
+   },
+   "stopped_share": {
+    "value": 2.14,
+    "unit": "%",
+    "meaning": "the same as a share of running VMs"
+   },
+   "returned_share": {
+    "value": 100.0,
+    "unit": "%",
+    "meaning": "share of those stopped VMs that came back later"
+   },
+   "running_vms_min": {
+    "value": 226068,
+    "unit": "VMs",
+    "meaning": "fewest running VMs in any hour"
+   },
+   "running_vms_max": {
+    "value": 230854,
+    "unit": "VMs",
+    "meaning": "most running VMs in any hour"
+   },
+   "avg_cpu": {
+    "value": 9.92,
+    "unit": "%",
+    "meaning": "average CPU use of the running VMs"
+   },
+   "avg_cpu_change": {
+    "value": -0.12,
+    "unit": "change pp",
+    "meaning": "change in average CPU from the previous day, in percentage points"
+   },
+   "deployment_1_id": {
+    "value": "nhMrnCLA",
+    "unit": "text",
+    "meaning": "deployment with the number 1 most missing readings on this day (shortened id)"
+   },
+   "deployment_1_missing": {
+    "value": 43904,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_1_share": {
+    "value": 10.0,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_2_id": {
+    "value": "PoB8gEmQ",
+    "unit": "text",
+    "meaning": "deployment with the number 2 most missing readings on this day (shortened id)"
+   },
+   "deployment_2_missing": {
+    "value": 31772,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_2_share": {
+    "value": 7.2,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_3_id": {
+    "value": "tnTvubjA",
+    "unit": "text",
+    "meaning": "deployment with the number 3 most missing readings on this day (shortened id)"
+   },
+   "deployment_3_missing": {
+    "value": 28297,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_3_share": {
+    "value": 6.4,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   }
+  },
+  "22": {
+   "missing_total": {
+    "value": 333573,
+    "unit": "readings",
+    "meaning": "missing readings during the day"
+   },
+   "missing_share": {
+    "value": 0.51,
+    "unit": "%",
+    "meaning": "missing readings as a share of the expected readings"
+   },
+   "missing_rank": {
+    "value": "13 of 30",
+    "unit": "text",
+    "meaning": "rank of the day by missing readings; 1 is the day with the most"
+   },
+   "missing_change": {
+    "value": -24.4,
+    "unit": "change %",
+    "meaning": "change in missing readings from the previous day"
+   },
+   "worst_hour": {
+    "value": "03:00",
+    "unit": "text",
+    "meaning": "hour with the most missing readings"
+   },
+   "worst_hour_missing": {
+    "value": 14655,
+    "unit": "readings",
+    "meaning": "missing readings in that hour"
+   },
+   "failure_hours": {
+    "value": 0,
+    "unit": "hours",
+    "meaning": "hours with a possible collection failure: an unusually large share of VMs stopped reporting"
+   },
+   "stopped_hour": {
+    "value": "03:00",
+    "unit": "text",
+    "meaning": "hour in which the largest share of VMs stopped reporting"
+   },
+   "stopped_vms": {
+    "value": 759,
+    "unit": "VMs",
+    "meaning": "VMs that stopped reporting in that hour"
+   },
+   "stopped_share": {
+    "value": 0.33,
+    "unit": "%",
+    "meaning": "the same as a share of running VMs"
+   },
+   "returned_share": {
+    "value": 100.0,
+    "unit": "%",
+    "meaning": "share of those stopped VMs that came back later"
+   },
+   "running_vms_min": {
+    "value": 224921,
+    "unit": "VMs",
+    "meaning": "fewest running VMs in any hour"
+   },
+   "running_vms_max": {
+    "value": 229194,
+    "unit": "VMs",
+    "meaning": "most running VMs in any hour"
+   },
+   "avg_cpu": {
+    "value": 9.51,
+    "unit": "%",
+    "meaning": "average CPU use of the running VMs"
+   },
+   "avg_cpu_change": {
+    "value": -0.41,
+    "unit": "change pp",
+    "meaning": "change in average CPU from the previous day, in percentage points"
+   },
+   "deployment_1_id": {
+    "value": "nhMrnCLA",
+    "unit": "text",
+    "meaning": "deployment with the number 1 most missing readings on this day (shortened id)"
+   },
+   "deployment_1_missing": {
+    "value": 43817,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_1_share": {
+    "value": 13.1,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_2_id": {
+    "value": "PoB8gEmQ",
+    "unit": "text",
+    "meaning": "deployment with the number 2 most missing readings on this day (shortened id)"
+   },
+   "deployment_2_missing": {
+    "value": 32577,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_2_share": {
+    "value": 9.8,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_3_id": {
+    "value": "k+kQMvWQ",
+    "unit": "text",
+    "meaning": "deployment with the number 3 most missing readings on this day (shortened id)"
+   },
+   "deployment_3_missing": {
+    "value": 16516,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_3_share": {
+    "value": 5.0,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   }
+  },
+  "23": {
+   "missing_total": {
+    "value": 350904,
+    "unit": "readings",
+    "meaning": "missing readings during the day"
+   },
+   "missing_share": {
+    "value": 0.54,
+    "unit": "%",
+    "meaning": "missing readings as a share of the expected readings"
+   },
+   "missing_rank": {
+    "value": "9 of 30",
+    "unit": "text",
+    "meaning": "rank of the day by missing readings; 1 is the day with the most"
+   },
+   "missing_change": {
+    "value": 5.2,
+    "unit": "change %",
+    "meaning": "change in missing readings from the previous day"
+   },
+   "worst_hour": {
+    "value": "19:00",
+    "unit": "text",
+    "meaning": "hour with the most missing readings"
+   },
+   "worst_hour_missing": {
+    "value": 37562,
+    "unit": "readings",
+    "meaning": "missing readings in that hour"
+   },
+   "failure_hours": {
+    "value": 1,
+    "unit": "hours",
+    "meaning": "hours with a possible collection failure: an unusually large share of VMs stopped reporting"
+   },
+   "failure_hours_when": {
+    "value": "19:00-19:59",
+    "unit": "text",
+    "meaning": "when those hours were"
+   },
+   "stopped_hour": {
+    "value": "19:00",
+    "unit": "text",
+    "meaning": "hour in which the largest share of VMs stopped reporting"
+   },
+   "stopped_vms": {
+    "value": 22024,
+    "unit": "VMs",
+    "meaning": "VMs that stopped reporting in that hour"
+   },
+   "stopped_share": {
+    "value": 9.74,
+    "unit": "%",
+    "meaning": "the same as a share of running VMs"
+   },
+   "returned_share": {
+    "value": 100.0,
+    "unit": "%",
+    "meaning": "share of those stopped VMs that came back later"
+   },
+   "running_vms_min": {
+    "value": 224441,
+    "unit": "VMs",
+    "meaning": "fewest running VMs in any hour"
+   },
+   "running_vms_max": {
+    "value": 226550,
+    "unit": "VMs",
+    "meaning": "most running VMs in any hour"
+   },
+   "avg_cpu": {
+    "value": 9.55,
+    "unit": "%",
+    "meaning": "average CPU use of the running VMs"
+   },
+   "avg_cpu_change": {
+    "value": 0.04,
+    "unit": "change pp",
+    "meaning": "change in average CPU from the previous day, in percentage points"
+   },
+   "deployment_1_id": {
+    "value": "nhMrnCLA",
+    "unit": "text",
+    "meaning": "deployment with the number 1 most missing readings on this day (shortened id)"
+   },
+   "deployment_1_missing": {
+    "value": 43819,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_1_share": {
+    "value": 12.5,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_2_id": {
+    "value": "PoB8gEmQ",
+    "unit": "text",
+    "meaning": "deployment with the number 2 most missing readings on this day (shortened id)"
+   },
+   "deployment_2_missing": {
+    "value": 33965,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_2_share": {
+    "value": 9.7,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_3_id": {
+    "value": "k+kQMvWQ",
+    "unit": "text",
+    "meaning": "deployment with the number 3 most missing readings on this day (shortened id)"
+   },
+   "deployment_3_missing": {
+    "value": 17270,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_3_share": {
+    "value": 4.9,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   }
+  },
+  "24": {
+   "missing_total": {
+    "value": 360004,
+    "unit": "readings",
+    "meaning": "missing readings during the day"
+   },
+   "missing_share": {
+    "value": 0.55,
+    "unit": "%",
+    "meaning": "missing readings as a share of the expected readings"
+   },
+   "missing_rank": {
+    "value": "7 of 30",
+    "unit": "text",
+    "meaning": "rank of the day by missing readings; 1 is the day with the most"
+   },
+   "missing_change": {
+    "value": 2.6,
+    "unit": "change %",
+    "meaning": "change in missing readings from the previous day"
+   },
+   "worst_hour": {
+    "value": "22:00",
+    "unit": "text",
+    "meaning": "hour with the most missing readings"
+   },
+   "worst_hour_missing": {
+    "value": 28199,
+    "unit": "readings",
+    "meaning": "missing readings in that hour"
+   },
+   "failure_hours": {
+    "value": 3,
+    "unit": "hours",
+    "meaning": "hours with a possible collection failure: an unusually large share of VMs stopped reporting"
+   },
+   "failure_hours_when": {
+    "value": "00:00-00:59, 21:00-22:59",
+    "unit": "text",
+    "meaning": "when those hours were"
+   },
+   "stopped_hour": {
+    "value": "00:00",
+    "unit": "text",
+    "meaning": "hour in which the largest share of VMs stopped reporting"
+   },
+   "stopped_vms": {
+    "value": 12204,
+    "unit": "VMs",
+    "meaning": "VMs that stopped reporting in that hour"
+   },
+   "stopped_share": {
+    "value": 5.39,
+    "unit": "%",
+    "meaning": "the same as a share of running VMs"
+   },
+   "returned_share": {
+    "value": 100.0,
+    "unit": "%",
+    "meaning": "share of those stopped VMs that came back later"
+   },
+   "running_vms_min": {
+    "value": 225048,
+    "unit": "VMs",
+    "meaning": "fewest running VMs in any hour"
+   },
+   "running_vms_max": {
+    "value": 231743,
+    "unit": "VMs",
+    "meaning": "most running VMs in any hour"
+   },
+   "avg_cpu": {
+    "value": 10.09,
+    "unit": "%",
+    "meaning": "average CPU use of the running VMs"
+   },
+   "avg_cpu_change": {
+    "value": 0.54,
+    "unit": "change pp",
+    "meaning": "change in average CPU from the previous day, in percentage points"
+   },
+   "deployment_1_id": {
+    "value": "nhMrnCLA",
+    "unit": "text",
+    "meaning": "deployment with the number 1 most missing readings on this day (shortened id)"
+   },
+   "deployment_1_missing": {
+    "value": 43838,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_1_share": {
+    "value": 12.2,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_2_id": {
+    "value": "PoB8gEmQ",
+    "unit": "text",
+    "meaning": "deployment with the number 2 most missing readings on this day (shortened id)"
+   },
+   "deployment_2_missing": {
+    "value": 33781,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_2_share": {
+    "value": 9.4,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_3_id": {
+    "value": "k+kQMvWQ",
+    "unit": "text",
+    "meaning": "deployment with the number 3 most missing readings on this day (shortened id)"
+   },
+   "deployment_3_missing": {
+    "value": 19204,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_3_share": {
+    "value": 5.3,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   }
+  },
+  "25": {
+   "missing_total": {
+    "value": 345432,
+    "unit": "readings",
+    "meaning": "missing readings during the day"
+   },
+   "missing_share": {
+    "value": 0.53,
+    "unit": "%",
+    "meaning": "missing readings as a share of the expected readings"
+   },
+   "missing_rank": {
+    "value": "10 of 30",
+    "unit": "text",
+    "meaning": "rank of the day by missing readings; 1 is the day with the most"
+   },
+   "missing_change": {
+    "value": -4.0,
+    "unit": "change %",
+    "meaning": "change in missing readings from the previous day"
+   },
+   "worst_hour": {
+    "value": "20:00",
+    "unit": "text",
+    "meaning": "hour with the most missing readings"
+   },
+   "worst_hour_missing": {
+    "value": 16276,
+    "unit": "readings",
+    "meaning": "missing readings in that hour"
+   },
+   "failure_hours": {
+    "value": 0,
+    "unit": "hours",
+    "meaning": "hours with a possible collection failure: an unusually large share of VMs stopped reporting"
+   },
+   "stopped_hour": {
+    "value": "20:00",
+    "unit": "text",
+    "meaning": "hour in which the largest share of VMs stopped reporting"
+   },
+   "stopped_vms": {
+    "value": 1234,
+    "unit": "VMs",
+    "meaning": "VMs that stopped reporting in that hour"
+   },
+   "stopped_share": {
+    "value": 0.54,
+    "unit": "%",
+    "meaning": "the same as a share of running VMs"
+   },
+   "returned_share": {
+    "value": 100.0,
+    "unit": "%",
+    "meaning": "share of those stopped VMs that came back later"
+   },
+   "running_vms_min": {
+    "value": 226379,
+    "unit": "VMs",
+    "meaning": "fewest running VMs in any hour"
+   },
+   "running_vms_max": {
+    "value": 230693,
+    "unit": "VMs",
+    "meaning": "most running VMs in any hour"
+   },
+   "avg_cpu": {
+    "value": 10.01,
+    "unit": "%",
+    "meaning": "average CPU use of the running VMs"
+   },
+   "avg_cpu_change": {
+    "value": -0.08,
+    "unit": "change pp",
+    "meaning": "change in average CPU from the previous day, in percentage points"
+   },
+   "deployment_1_id": {
+    "value": "nhMrnCLA",
+    "unit": "text",
+    "meaning": "deployment with the number 1 most missing readings on this day (shortened id)"
+   },
+   "deployment_1_missing": {
+    "value": 43786,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_1_share": {
+    "value": 12.7,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_2_id": {
+    "value": "PoB8gEmQ",
+    "unit": "text",
+    "meaning": "deployment with the number 2 most missing readings on this day (shortened id)"
+   },
+   "deployment_2_missing": {
+    "value": 32974,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_2_share": {
+    "value": 9.5,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_3_id": {
+    "value": "k+kQMvWQ",
+    "unit": "text",
+    "meaning": "deployment with the number 3 most missing readings on this day (shortened id)"
+   },
+   "deployment_3_missing": {
+    "value": 20702,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_3_share": {
+    "value": 6.0,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   }
+  },
+  "26": {
+   "missing_total": {
+    "value": 420306,
+    "unit": "readings",
+    "meaning": "missing readings during the day"
+   },
+   "missing_share": {
+    "value": 0.64,
+    "unit": "%",
+    "meaning": "missing readings as a share of the expected readings"
+   },
+   "missing_rank": {
+    "value": "3 of 30",
+    "unit": "text",
+    "meaning": "rank of the day by missing readings; 1 is the day with the most"
+   },
+   "missing_change": {
+    "value": 21.7,
+    "unit": "change %",
+    "meaning": "change in missing readings from the previous day"
+   },
+   "worst_hour": {
+    "value": "02:00",
+    "unit": "text",
+    "meaning": "hour with the most missing readings"
+   },
+   "worst_hour_missing": {
+    "value": 41066,
+    "unit": "readings",
+    "meaning": "missing readings in that hour"
+   },
+   "failure_hours": {
+    "value": 2,
+    "unit": "hours",
+    "meaning": "hours with a possible collection failure: an unusually large share of VMs stopped reporting"
+   },
+   "failure_hours_when": {
+    "value": "02:00-03:59",
+    "unit": "text",
+    "meaning": "when those hours were"
+   },
+   "stopped_hour": {
+    "value": "02:00",
+    "unit": "text",
+    "meaning": "hour in which the largest share of VMs stopped reporting"
+   },
+   "stopped_vms": {
+    "value": 26141,
+    "unit": "VMs",
+    "meaning": "VMs that stopped reporting in that hour"
+   },
+   "stopped_share": {
+    "value": 11.35,
+    "unit": "%",
+    "meaning": "the same as a share of running VMs"
+   },
+   "returned_share": {
+    "value": 100.0,
+    "unit": "%",
+    "meaning": "share of those stopped VMs that came back later"
+   },
+   "running_vms_min": {
+    "value": 226765,
+    "unit": "VMs",
+    "meaning": "fewest running VMs in any hour"
+   },
+   "running_vms_max": {
+    "value": 232407,
+    "unit": "VMs",
+    "meaning": "most running VMs in any hour"
+   },
+   "avg_cpu": {
+    "value": 9.97,
+    "unit": "%",
+    "meaning": "average CPU use of the running VMs"
+   },
+   "avg_cpu_change": {
+    "value": -0.04,
+    "unit": "change pp",
+    "meaning": "change in average CPU from the previous day, in percentage points"
+   },
+   "deployment_1_id": {
+    "value": "nhMrnCLA",
+    "unit": "text",
+    "meaning": "deployment with the number 1 most missing readings on this day (shortened id)"
+   },
+   "deployment_1_missing": {
+    "value": 43859,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_1_share": {
+    "value": 10.4,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_2_id": {
+    "value": "tnTvubjA",
+    "unit": "text",
+    "meaning": "deployment with the number 2 most missing readings on this day (shortened id)"
+   },
+   "deployment_2_missing": {
+    "value": 33063,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_2_share": {
+    "value": 7.9,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_3_id": {
+    "value": "PoB8gEmQ",
+    "unit": "text",
+    "meaning": "deployment with the number 3 most missing readings on this day (shortened id)"
+   },
+   "deployment_3_missing": {
+    "value": 31886,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_3_share": {
+    "value": 7.6,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   }
+  },
+  "27": {
+   "missing_total": {
+    "value": 362286,
+    "unit": "readings",
+    "meaning": "missing readings during the day"
+   },
+   "missing_share": {
+    "value": 0.56,
+    "unit": "%",
+    "meaning": "missing readings as a share of the expected readings"
+   },
+   "missing_rank": {
+    "value": "6 of 30",
+    "unit": "text",
+    "meaning": "rank of the day by missing readings; 1 is the day with the most"
+   },
+   "missing_change": {
+    "value": -13.8,
+    "unit": "change %",
+    "meaning": "change in missing readings from the previous day"
+   },
+   "worst_hour": {
+    "value": "00:00",
+    "unit": "text",
+    "meaning": "hour with the most missing readings"
+   },
+   "worst_hour_missing": {
+    "value": 17367,
+    "unit": "readings",
+    "meaning": "missing readings in that hour"
+   },
+   "failure_hours": {
+    "value": 0,
+    "unit": "hours",
+    "meaning": "hours with a possible collection failure: an unusually large share of VMs stopped reporting"
+   },
+   "stopped_hour": {
+    "value": "23:00",
+    "unit": "text",
+    "meaning": "hour in which the largest share of VMs stopped reporting"
+   },
+   "stopped_vms": {
+    "value": 1123,
+    "unit": "VMs",
+    "meaning": "VMs that stopped reporting in that hour"
+   },
+   "stopped_share": {
+    "value": 0.49,
+    "unit": "%",
+    "meaning": "the same as a share of running VMs"
+   },
+   "returned_share": {
+    "value": 100.0,
+    "unit": "%",
+    "meaning": "share of those stopped VMs that came back later"
+   },
+   "running_vms_min": {
+    "value": 226944,
+    "unit": "VMs",
+    "meaning": "fewest running VMs in any hour"
+   },
+   "running_vms_max": {
+    "value": 231846,
+    "unit": "VMs",
+    "meaning": "most running VMs in any hour"
+   },
+   "avg_cpu": {
+    "value": 9.95,
+    "unit": "%",
+    "meaning": "average CPU use of the running VMs"
+   },
+   "avg_cpu_change": {
+    "value": -0.02,
+    "unit": "change pp",
+    "meaning": "change in average CPU from the previous day, in percentage points"
+   },
+   "deployment_1_id": {
+    "value": "nhMrnCLA",
+    "unit": "text",
+    "meaning": "deployment with the number 1 most missing readings on this day (shortened id)"
+   },
+   "deployment_1_missing": {
+    "value": 43787,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_1_share": {
+    "value": 12.1,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_2_id": {
+    "value": "tnTvubjA",
+    "unit": "text",
+    "meaning": "deployment with the number 2 most missing readings on this day (shortened id)"
+   },
+   "deployment_2_missing": {
+    "value": 42912,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_2_share": {
+    "value": 11.8,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_3_id": {
+    "value": "PoB8gEmQ",
+    "unit": "text",
+    "meaning": "deployment with the number 3 most missing readings on this day (shortened id)"
+   },
+   "deployment_3_missing": {
+    "value": 32068,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_3_share": {
+    "value": 8.9,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   }
+  },
+  "28": {
+   "missing_total": {
+    "value": 358297,
+    "unit": "readings",
+    "meaning": "missing readings during the day"
+   },
+   "missing_share": {
+    "value": 0.55,
+    "unit": "%",
+    "meaning": "missing readings as a share of the expected readings"
+   },
+   "missing_rank": {
+    "value": "8 of 30",
+    "unit": "text",
+    "meaning": "rank of the day by missing readings; 1 is the day with the most"
+   },
+   "missing_change": {
+    "value": -1.1,
+    "unit": "change %",
+    "meaning": "change in missing readings from the previous day"
+   },
+   "worst_hour": {
+    "value": "21:00",
+    "unit": "text",
+    "meaning": "hour with the most missing readings"
+   },
+   "worst_hour_missing": {
+    "value": 23459,
+    "unit": "readings",
+    "meaning": "missing readings in that hour"
+   },
+   "failure_hours": {
+    "value": 11,
+    "unit": "hours",
+    "meaning": "hours with a possible collection failure: an unusually large share of VMs stopped reporting"
+   },
+   "failure_hours_when": {
+    "value": "08:00-08:59, 11:00-16:59, 19:00-22:59",
+    "unit": "text",
+    "meaning": "when those hours were"
+   },
+   "stopped_hour": {
+    "value": "21:00",
+    "unit": "text",
+    "meaning": "hour in which the largest share of VMs stopped reporting"
+   },
+   "stopped_vms": {
+    "value": 13846,
+    "unit": "VMs",
+    "meaning": "VMs that stopped reporting in that hour"
+   },
+   "stopped_share": {
+    "value": 6.01,
+    "unit": "%",
+    "meaning": "the same as a share of running VMs"
+   },
+   "returned_share": {
+    "value": 100.0,
+    "unit": "%",
+    "meaning": "share of those stopped VMs that came back later"
+   },
+   "running_vms_min": {
+    "value": 226701,
+    "unit": "VMs",
+    "meaning": "fewest running VMs in any hour"
+   },
+   "running_vms_max": {
+    "value": 231114,
+    "unit": "VMs",
+    "meaning": "most running VMs in any hour"
+   },
+   "avg_cpu": {
+    "value": 9.85,
+    "unit": "%",
+    "meaning": "average CPU use of the running VMs"
+   },
+   "avg_cpu_change": {
+    "value": -0.1,
+    "unit": "change pp",
+    "meaning": "change in average CPU from the previous day, in percentage points"
+   },
+   "deployment_1_id": {
+    "value": "nhMrnCLA",
+    "unit": "text",
+    "meaning": "deployment with the number 1 most missing readings on this day (shortened id)"
+   },
+   "deployment_1_missing": {
+    "value": 36053,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_1_share": {
+    "value": 10.1,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_2_id": {
+    "value": "tnTvubjA",
+    "unit": "text",
+    "meaning": "deployment with the number 2 most missing readings on this day (shortened id)"
+   },
+   "deployment_2_missing": {
+    "value": 33999,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_2_share": {
+    "value": 9.5,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_3_id": {
+    "value": "PoB8gEmQ",
+    "unit": "text",
+    "meaning": "deployment with the number 3 most missing readings on this day (shortened id)"
+   },
+   "deployment_3_missing": {
+    "value": 31923,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_3_share": {
+    "value": 8.9,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   }
+  },
+  "29": {
+   "missing_total": {
+    "value": 157422,
+    "unit": "readings",
+    "meaning": "missing readings during the day"
+   },
+   "missing_share": {
+    "value": 0.24,
+    "unit": "%",
+    "meaning": "missing readings as a share of the expected readings"
+   },
+   "missing_rank": {
+    "value": "30 of 30",
+    "unit": "text",
+    "meaning": "rank of the day by missing readings; 1 is the day with the most"
+   },
+   "missing_change": {
+    "value": -56.1,
+    "unit": "change %",
+    "meaning": "change in missing readings from the previous day"
+   },
+   "worst_hour": {
+    "value": "14:00",
+    "unit": "text",
+    "meaning": "hour with the most missing readings"
+   },
+   "worst_hour_missing": {
+    "value": 15626,
+    "unit": "readings",
+    "meaning": "missing readings in that hour"
+   },
+   "failure_hours": {
+    "value": 5,
+    "unit": "hours",
+    "meaning": "hours with a possible collection failure: an unusually large share of VMs stopped reporting"
+   },
+   "failure_hours_when": {
+    "value": "02:00-02:59, 12:00-15:59",
+    "unit": "text",
+    "meaning": "when those hours were"
+   },
+   "stopped_hour": {
+    "value": "14:00",
+    "unit": "text",
+    "meaning": "hour in which the largest share of VMs stopped reporting"
+   },
+   "stopped_vms": {
+    "value": 9071,
+    "unit": "VMs",
+    "meaning": "VMs that stopped reporting in that hour"
+   },
+   "stopped_share": {
+    "value": 4.01,
+    "unit": "%",
+    "meaning": "the same as a share of running VMs"
+   },
+   "returned_share": {
+    "value": 100.0,
+    "unit": "%",
+    "meaning": "share of those stopped VMs that came back later"
+   },
+   "running_vms_min": {
+    "value": 225583,
+    "unit": "VMs",
+    "meaning": "fewest running VMs in any hour"
+   },
+   "running_vms_max": {
+    "value": 228854,
+    "unit": "VMs",
+    "meaning": "most running VMs in any hour"
+   },
+   "avg_cpu": {
+    "value": 9.45,
+    "unit": "%",
+    "meaning": "average CPU use of the running VMs"
+   },
+   "avg_cpu_change": {
+    "value": -0.4,
+    "unit": "change pp",
+    "meaning": "change in average CPU from the previous day, in percentage points"
+   },
+   "deployment_1_id": {
+    "value": "PoB8gEmQ",
+    "unit": "text",
+    "meaning": "deployment with the number 1 most missing readings on this day (shortened id)"
+   },
+   "deployment_1_missing": {
+    "value": 31899,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_1_share": {
+    "value": 20.3,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_2_id": {
+    "value": "k+kQMvWQ",
+    "unit": "text",
+    "meaning": "deployment with the number 2 most missing readings on this day (shortened id)"
+   },
+   "deployment_2_missing": {
+    "value": 13518,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_2_share": {
+    "value": 8.6,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   },
+   "deployment_3_id": {
+    "value": "8NleXF/w",
+    "unit": "text",
+    "meaning": "deployment with the number 3 most missing readings on this day (shortened id)"
+   },
+   "deployment_3_missing": {
+    "value": 10732,
+    "unit": "readings",
+    "meaning": "its missing readings"
+   },
+   "deployment_3_share": {
+    "value": 6.8,
+    "unit": "%",
+    "meaning": "its share of the day's missing readings"
+   }
+  }
+ }
+}
