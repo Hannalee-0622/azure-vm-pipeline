@@ -1,0 +1,72 @@
+{
+  "from_log": {
+    "files": 195,
+    "rows": 1942780023,
+    "valid_rows": 1942780023,
+    "quarantined_rows": 0,
+    "quarantined_by_reason": {
+      "null_value": 0,
+      "unknown_vm": 0,
+      "out_of_range": 0,
+      "min_gt_max": 0,
+      "avg_outside_min_max": 0,
+      "ts_not_aligned": 0,
+      "outside_vm_lifetime": 0,
+      "duplicate": 0,
+      "conflicting_duplicate": 0
+    },
+    "raw_gz_bytes": 166566456024,
+    "download": {
+      "total_s": 18571.3,
+      "avg_per_file_s": 95.24,
+      "min_s": 0.0,
+      "max_s": 386.6,
+      "files_with_0s": [
+        1,
+        4
+      ]
+    },
+    "load": {
+      "total_s": 777.1,
+      "avg_per_file_s": 3.99,
+      "min_s": 1.3,
+      "max_s": 4.9
+    },
+    "write": {
+      "total_s": 29.6,
+      "avg_per_file_s": 0.15,
+      "min_s": 0.1,
+      "max_s": 0.5
+    }
+  },
+  "from_disk": {
+    "rows": 1942780023,
+    "distinct_vms": 2695548,
+    "vms_in_vm_dim": 2695548,
+    "ts_min": 0,
+    "ts_max": 2591400,
+    "day_partitions": 30,
+    "distinct_days_in_ts": 30,
+    "parquet_files": 914,
+    "bytes": 27480208822,
+    "gib": 25.59,
+    "quarantine_files": 0,
+    "quarantine_rows": 0,
+    "staging_files_left": [],
+    "scan_seconds": 9.2
+  },
+  "checks": {
+    "all_195_files_logged_once": true,
+    "log_rows_eq_valid_plus_quarantined": true,
+    "log_reasons_sum_eq_quarantined": true,
+    "lake_rows_eq_log_valid": true,
+    "lake_rows_eq_log_valid_for_every_file": true,
+    "quarantine_rows_eq_log_quarantined": true,
+    "ts_range_eq_log": true,
+    "day_folders_eq_days_in_ts": true,
+    "staging_empty": true
+  },
+  "files_that_differ": {},
+  "all_checks_passed": true,
+  "raw_gz_over_lake": 6.06
+}

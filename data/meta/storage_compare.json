@@ -1,0 +1,59 @@
+{
+  "raw_file_no": 1,
+  "float_lake": {
+    "rows": 10000000,
+    "files": 4,
+    "bytes": 141444030,
+    "bytes_per_column": {
+      "cpu_avg": 36234561,
+      "cpu_max": 36357099,
+      "cpu_min": 36132759,
+      "file_no": 5695,
+      "ts": 7589,
+      "vm_key": 32652834
+    },
+    "cpu_types": [
+      [
+        "FLOAT"
+      ]
+    ]
+  },
+  "float_rewritten_control": {
+    "rows": 10000000,
+    "files": 4,
+    "bytes": 141454520,
+    "bytes_per_column": {
+      "cpu_avg": 36234661,
+      "cpu_max": 36357385,
+      "cpu_min": 36132756,
+      "file_no": 5829,
+      "ts": 7859,
+      "vm_key": 32661300
+    },
+    "cpu_types": [
+      [
+        "FLOAT"
+      ]
+    ]
+  },
+  "double_temp": {
+    "rows": 10000000,
+    "files": 4,
+    "bytes": 260981102,
+    "bytes_per_column": {
+      "cpu_avg": 76166606,
+      "cpu_max": 75695863,
+      "cpu_min": 76386947,
+      "file_no": 5695,
+      "ts": 7640,
+      "vm_key": 32660773
+    },
+    "cpu_types": [
+      [
+        "DOUBLE"
+      ]
+    ]
+  },
+  "double_over_float": 1.845,
+  "float_saves_pct": 45.8
+}

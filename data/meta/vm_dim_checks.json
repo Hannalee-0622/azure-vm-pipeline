@@ -1,0 +1,30 @@
+{
+  "rows": 2695548,
+  "duplicate_vm_id": 0,
+  "created_after_deleted": 0,
+  "cpu_out_of_range": 0,
+  "avg_gt_max": 0,
+  "p95_gt_max": 0,
+  "null_key_fields": 0,
+  "categories": {
+    "Interactive": 78478,
+    "Unknown": 2457455,
+    "Delay-insensitive": 159615
+  },
+  "core_buckets": {
+    "2": 1586588,
+    "24": 80501,
+    "4": 823893,
+    "8": 193643,
+    ">24": 10923
+  },
+  "memory_buckets": {
+    "2": 326044,
+    "32": 846387,
+    "4": 413201,
+    "64": 84061,
+    "8": 1014932,
+    ">64": 10923
+  },
+  "seconds": 4.8
+}

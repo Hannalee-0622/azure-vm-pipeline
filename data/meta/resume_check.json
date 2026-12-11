@@ -1,0 +1,83 @@
+{
+  "expected_rows": 50000000,
+  "full_load": {
+    "lake_rows": 50000000,
+    "distinct_vm_key_ts": 50000000,
+    "rows_per_file": {
+      "1": 10000000,
+      "2": 10000000,
+      "3": 10000000,
+      "4": 10000000,
+      "5": 10000000
+    },
+    "ts_min_max": [
+      0,
+      66600
+    ],
+    "lake_files": 23,
+    "lake_bytes": 707247067,
+    "quarantine_files": 0,
+    "queries_during_load": {
+      "queries_ok": 2005,
+      "queries_before_first_file": 774,
+      "queries_failed": 0,
+      "errors": [],
+      "row_counts_seen": [
+        10000000,
+        20000000,
+        30000000,
+        40000000,
+        50000000
+      ]
+    }
+  },
+  "killed": {
+    "return_code": -9,
+    "staging_files_left": {
+      "lake/_staging/file_004/readings/day=0/hour=11/data_0.parquet": {
+        "bytes": 0,
+        "complete": false
+      },
+      "lake/_staging/file_004/readings/day=0/hour=12/data_0.parquet": {
+        "bytes": 401326,
+        "complete": false
+      },
+      "lake/_staging/file_004/readings/day=0/hour=13/data_0.parquet": {
+        "bytes": 0,
+        "complete": false
+      }
+    },
+    "file_004_in_lake": 0,
+    "lake_rows_queried": 40000000
+  },
+  "rerun": {
+    "lake_rows": 50000000,
+    "distinct_vm_key_ts": 50000000,
+    "rows_per_file": {
+      "1": 10000000,
+      "2": 10000000,
+      "3": 10000000,
+      "4": 10000000,
+      "5": 10000000
+    },
+    "ts_min_max": [
+      0,
+      66600
+    ],
+    "lake_files": 23,
+    "lake_bytes": 707241193,
+    "quarantine_files": 0,
+    "queries_during_load": {
+      "queries_ok": 37,
+      "queries_before_first_file": 0,
+      "queries_failed": 0,
+      "errors": [],
+      "row_counts_seen": [
+        40000000,
+        50000000
+      ]
+    },
+    "staging_files_left": 0
+  },
+  "passed": true
+}

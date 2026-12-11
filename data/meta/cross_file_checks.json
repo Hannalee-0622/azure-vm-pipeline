@@ -1,0 +1,154 @@
+{
+  "repeated_rows": {
+    "rows": 1942780023,
+    "rows_in_wrong_day_folder": 0,
+    "rows_off_5_minute_grid": 0,
+    "same_value_pairs": 0,
+    "same_value_extra_rows": 0,
+    "conflicting_pairs": 0,
+    "conflicting_rows": 0,
+    "pairs_crossing_files": 0
+  },
+  "gaps": {
+    "vms": 2695548,
+    "vms_with_missing": 237623,
+    "expected_readings": 1952139584,
+    "actual_readings": 1942780023,
+    "missing_readings": 9359561,
+    "missing_readings_counted_from_gaps": 9359561,
+    "gap_count": 879775,
+    "missing_per_vm_with_missing": {
+      "median": 4,
+      "p95": 42,
+      "max": 7514
+    },
+    "missing_per_vm_all": {
+      "median": 0,
+      "p95": 3,
+      "max": 7514
+    },
+    "longest_gap_top10": [
+      {
+        "vm_key": 1083634,
+        "longest_gap_minutes": 37195,
+        "longest_gap_missing": 7439,
+        "longest_gap_last_seen_ts": 3000,
+        "first_ts": 0,
+        "last_ts": 2591400,
+        "expected": 8639,
+        "actual": 1199,
+        "missing": 7440
+      },
+      {
+        "vm_key": 1012083,
+        "longest_gap_minutes": 37190,
+        "longest_gap_missing": 7438,
+        "longest_gap_last_seen_ts": 3000,
+        "first_ts": 0,
+        "last_ts": 2591400,
+        "expected": 8639,
+        "actual": 1200,
+        "missing": 7439
+      },
+      {
+        "vm_key": 1863834,
+        "longest_gap_minutes": 37190,
+        "longest_gap_missing": 7438,
+        "longest_gap_last_seen_ts": 3000,
+        "first_ts": 0,
+        "last_ts": 2591400,
+        "expected": 8639,
+        "actual": 1200,
+        "missing": 7439
+      },
+      {
+        "vm_key": 1597489,
+        "longest_gap_minutes": 31640,
+        "longest_gap_missing": 6328,
+        "longest_gap_last_seen_ts": 195600,
+        "first_ts": 0,
+        "last_ts": 2274600,
+        "expected": 7583,
+        "actual": 1244,
+        "missing": 6339
+      },
+      {
+        "vm_key": 159902,
+        "longest_gap_minutes": 30650,
+        "longest_gap_missing": 6130,
+        "longest_gap_last_seen_ts": 575400,
+        "first_ts": 516300,
+        "last_ts": 2591400,
+        "expected": 6918,
+        "actual": 788,
+        "missing": 6130
+      },
+      {
+        "vm_key": 1072653,
+        "longest_gap_minutes": 29260,
+        "longest_gap_missing": 5852,
+        "longest_gap_last_seen_ts": 426900,
+        "first_ts": 0,
+        "last_ts": 2591400,
+        "expected": 8639,
+        "actual": 2777,
+        "missing": 5862
+      },
+      {
+        "vm_key": 93292,
+        "longest_gap_minutes": 29255,
+        "longest_gap_missing": 5851,
+        "longest_gap_last_seen_ts": 426900,
+        "first_ts": 0,
+        "last_ts": 2591400,
+        "expected": 8639,
+        "actual": 2785,
+        "missing": 5854
+      },
+      {
+        "vm_key": 1238258,
+        "longest_gap_minutes": 29255,
+        "longest_gap_missing": 5851,
+        "longest_gap_last_seen_ts": 426900,
+        "first_ts": 0,
+        "last_ts": 2591400,
+        "expected": 8639,
+        "actual": 2787,
+        "missing": 5852
+      },
+      {
+        "vm_key": 1573011,
+        "longest_gap_minutes": 29255,
+        "longest_gap_missing": 5851,
+        "longest_gap_last_seen_ts": 426900,
+        "first_ts": 0,
+        "last_ts": 2591400,
+        "expected": 8639,
+        "actual": 2783,
+        "missing": 5856
+      },
+      {
+        "vm_key": 2672119,
+        "longest_gap_minutes": 29255,
+        "longest_gap_missing": 5851,
+        "longest_gap_last_seen_ts": 426900,
+        "first_ts": 0,
+        "last_ts": 2591400,
+        "expected": 8639,
+        "actual": 2779,
+        "missing": 5860
+      }
+    ]
+  },
+  "checks": {
+    "rows_scanned_eq_log_valid_rows": true,
+    "every_row_in_its_day_folder": true,
+    "every_ts_on_5_minute_grid": true,
+    "missing_eq_missing_counted_from_gaps": true
+  },
+  "seconds": {
+    "days": 48.8,
+    "join_and_summarize": 0.3,
+    "total": 49.1
+  }
+}
